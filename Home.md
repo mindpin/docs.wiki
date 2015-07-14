@@ -1,4 +1,4 @@
-[[git]] / [[github]]  
+[[git]] / [[github]] / [[github pages]]  
 [[virtualbox]] / [[vagrant]]  
 [[sublime text]] / [[atom]]  
 [[heroku]] / [[cloud9]]  
