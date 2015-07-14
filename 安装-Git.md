@@ -15,10 +15,7 @@
 
 如果你碰巧用Debian或Ubuntu Linux，通过一条`sudo apt-get install git`就可以直接完成Git的安装，非常简单。
 
-<video width="638" height="478" controls>
-<source src="http://brightcove.vo.llnwd.net/v1/uds/pd/72312210001/201505/2937/72312210001_4229443850001_git-apt-install.mp4">
-<source src="http://liaoxuefeng-liaoxuefeng.stor.sinaapp.com/learngit/video/git-apt-install.mp4">
-</video>
+* 视频演示 - http://liaoxuefeng-liaoxuefeng.stor.sinaapp.com/learngit/video/git-apt-install.mp4
 
 老一点的Debian或Ubuntu Linux，要把命令改为`sudo apt-get install git-core`，因为以前有个软件也叫GIT（GNU Interactive Tools），结果Git就只能叫`git-core`了。由于Git名气实在太大，后来就把GNU Interactive Tools改成`gnuit`，`git-core`正式改为`git`。
 
