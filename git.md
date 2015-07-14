@@ -1,2 +1,2 @@
 ## @pimgeek
-[[git setup]]
+* [[安装-Git]]
