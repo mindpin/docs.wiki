@@ -29,7 +29,7 @@
 
 第二种方法更简单，也是推荐的方法，就是直接从AppStore安装Xcode，Xcode集成了Git，不过默认没有安装，你需要运行Xcode，选择菜单"Xcode"-\>"Preferences"，在弹出窗口中找到"Downloads"，选择"Command Line Tools"，点"Install"就可以完成安装了。
 
-![install-git-by-xcode](/files/attachments/001384907061183ba2a452af9de4a8a8640339239bc3e5e000/0)
+![install-git-by-xcode](http://i.teamkn.com/i/w5CzVNqf.png)
 
 Xcode是Apple官方IDE，功能非常强大，是开发Mac和iOS App的必选装备，而且是免费的！
 
@@ -43,7 +43,7 @@ msysgit是Windows版的Git，从[http://msysgit.github.io/][1]下载，然后按
 
 安装完成后，在开始菜单里找到"Git"-\>"Git Bash"，蹦出一个类似命令行窗口的东西，就说明Git安装成功！
 
-![install-git-on-windows](/files/attachments/001384907073134ef6feff559cf4ce3a2c5c588d2831c0a000/0)
+![install-git-on-windows](http://i.teamkn.com/i/R4pT65Ox.png)
 
 安装完成后，还需要最后一步设置，在命令行输入：
 
