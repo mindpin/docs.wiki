@@ -12,6 +12,10 @@
 
 * http://billie66.github.io/TLCL/index.html
 
+### 命令行的艺术
+
+* https://github.com/jlevy/the-art-of-command-line/blob/master/README-zh.md
+
 ### Linux 工具快速教程
 
 * http://linuxtools-rst.readthedocs.org/zh_CN/latest/
