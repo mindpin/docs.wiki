@@ -1,8 +1,12 @@
-## @pimgeek
+## 以下资料由 @pimgeek 搜集
 
 ### Happypeter - Linux 完全新手指南
 
 * http://happypeter.github.io/LGCB/book/
+
+### Happypeter - 面向开发者的 Linux 教程
+
+* http://www.imooc.com/view/181
 
 ### 好奇猫团队 - Linux 命令行教程
 
@@ -23,3 +27,6 @@
 ### Shell 编程基础
 
 * http://wiki.ubuntu.org.cn/Shell%E7%BC%96%E7%A8%8B%E5%9F%BA%E7%A1%80
+
+## 以上资料由 @pimgeek 搜集
+---
