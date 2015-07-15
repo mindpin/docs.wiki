@@ -5,7 +5,7 @@ http://book.haoduoshipin.com/gitbeijing/
 
 蒋鑫 - GitHub 权威指南  
 http://www.worldhello.net/gotgithub/
-  * github 版本库 - https://github.com/gotgit/gotgithub
+https://github.com/gotgit/gotgithub/
 
 GitHub 秘籍  
 http://snowdream86.gitbooks.io/github-cheat-sheet/content/zh/index.html
