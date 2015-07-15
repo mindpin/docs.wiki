@@ -40,5 +40,21 @@
 
 * http://wiki.ubuntu.org.cn/Shell%E7%BC%96%E7%A8%8B%E5%9F%BA%E7%A1%80
 
+### 你可能不知道的 Shell
+
+* http://coolshell.cn/articles/8619.html
+
+### Sed 简明教程
+
+* http://coolshell.cn/articles/9104.html
+
+### Awk 简明教程
+
+* http://coolshell.cn/articles/9070.html
+
+### 应该知道的 Linux 技巧
+
+* http://coolshell.cn/articles/8883.html
+
 ## 以上资料由 @pimgeek 搜集
 ---
