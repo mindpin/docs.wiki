@@ -24,6 +24,10 @@
 
 * http://cb.vu/unixtoolbox_zh_CN.xhtml
 
+### Linux Shell 十三问
+
+* https://github.com/wzb56/13_questions_of_shell
+
 ### Shell 脚本编程 30 分钟入门
 
 * https://github.com/qinjx/30min_guides/blob/master/shell.md
