@@ -1,8 +1,14 @@
 ## @pimgeek
 
+### Git 15 分钟上手教程（英文版）
+
+* https://try.github.io
+
 ### 廖雪峰官方网站Git教程
 
 ![](http://i.teamkn.com/i/YzSPtmcY.png)
+
+本教程面向初学者，实用性超强，边学边练，所学的Git命令是基础而必要的，掌握了这些就可以通过Git完成工作。
 
 * http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000
 
@@ -15,6 +21,8 @@
 ### Git 简明指南
 
 ![](http://rogerdudler.github.io/git-guide/img/trees.png)
+
+助你入门 git 的简明指南，木有高深内容 ;)
 
 * http://rogerdudler.github.io/git-guide/index.zh.html
 
