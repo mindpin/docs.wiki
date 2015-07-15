@@ -91,8 +91,7 @@ Git 基础
 小结
 [url](http://git-scm.com/book/zh/v1/%E8%B5%B7%E6%AD%A5-%E5%B0%8F%E7%BB%93)
 
-## 2\. Git 基础
-[url](http://git-scm.com/book/zh/v1/Git-%E5%9F%BA%E7%A1%80)
+## 2\. Git 基础 [url](http://git-scm.com/book/zh/v1/Git-%E5%9F%BA%E7%A1%80)
   * 2.1
 取得项目的 Git 仓库
 [url](http://git-scm.com/book/zh/v1/Git-%E5%9F%BA%E7%A1%80-%E5%8F%96%E5%BE%97%E9%A1%B9%E7%9B%AE%E7%9A%84-Git-%E4%BB%93%E5%BA%93)
