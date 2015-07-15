@@ -12,6 +12,10 @@
 
 * http://billie66.github.io/TLCL/index.html
 
+### Linux 工具快速教程
+
+* http://linuxtools-rst.readthedocs.org/zh_CN/latest/
+
 ### 鸟哥的 Linux 私房菜（基础篇）
 
 * http://vbird.dic.ksu.edu.tw/linux_basic/linux_basic.php
