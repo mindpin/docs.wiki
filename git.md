@@ -6,15 +6,11 @@
 
 ### 廖雪峰官方网站Git教程
 
-![](http://i.teamkn.com/i/YzSPtmcY.png)
-
 本教程面向初学者，实用性超强，边学边练，所学的Git命令是基础而必要的，掌握了这些就可以通过Git完成工作。
 
 * http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000
 
 ### Pro Git 中文教程（2009 年第一版）
-
-![](http://git-scm.com/images/books/pro-git@2x.jpg)
 
 * http://git-scm.com/book/zh/v1
 * GitBook 版本 - http://0532.gitbooks.io/progit/content/
@@ -28,8 +24,6 @@
 * http://rogerdudler.github.io/git-guide/index.zh.html
 
 ### 沉浸式学 Git
-
-![](http://igit.linuxtoy.org/img/jim.jpg)
 
 沉浸式学 Git 是一份强调通过实践来掌握 Git 基础用法的指南。本书包含 52 个实验，这些实验经过精心设计，篇幅皆十分短小，只需几分钟时间便可完成。对于想要快速学习 Git 的朋友而言，这是一本不可多得的好书。
 
@@ -61,7 +55,10 @@
 
 * https://github.com/flyhigher139/Git-Cheat-Sheet
 
-### 
+### Git 入门介绍资料
+
+* https://github.com/xirong/my-git#入门介绍资料
+
 
 ## 以上资料由 @pimgeek 搜集
 ---
