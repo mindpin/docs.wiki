@@ -1,5 +1,9 @@
 ## @pimgeek
 
+### Happypeter - Linux 完全新手指南
+
+* http://happypeter.github.io/LGCB/book/
+
 ### 好奇猫团队 - Linux 命令行教程
 
 * http://billie66.github.io/TLCL/index.html
