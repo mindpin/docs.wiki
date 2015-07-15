@@ -4,6 +4,10 @@
 
 * http://billie66.github.io/TLCL/index.html
 
-### Shell脚本编程30分钟入门
+### Shell 脚本编程 30 分钟入门
 
 * https://github.com/qinjx/30min_guides/blob/master/shell.md
+
+### Shell 编程基础
+
+* http://wiki.ubuntu.org.cn/Shell%E7%BC%96%E7%A8%8B%E5%9F%BA%E7%A1%80
