@@ -2,3 +2,21 @@
 
 * http://www.worldhello.net/gotgithub/
   * github 版本库 - https://github.com/gotgit/gotgithub
+
+### Markdown 相关教程
+
+#### Markdown 快速入门
+
+* http://wowubuntu.com/markdown/basic.html)
+
+#### Markdown 简明教程
+
+* http://jianshu.io/p/7bd23251da0a
+
+#### Markdown 语法说明
+
+* http://wowubuntu.com/markdown/
+
+#### 献给写作者的 Markdown 新手指南
+
+* http://jianshu.io/p/q81RER
