@@ -15,7 +15,11 @@
 
 #### Markdown 快速入门
 
-* http://wowubuntu.com/markdown/basic.html)
+* http://wowubuntu.com/markdown/basic.html
+
+#### Markdown 入门参考
+
+* https://github.com/LearnShare/Learning-Markdown
 
 #### Markdown 简明教程
 
