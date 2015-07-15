@@ -11,3 +11,9 @@
 ![](http://git-scm.com/images/books/pro-git@2x.jpg)
 
 * http://git-scm.com/book/zh/v1
+
+### Git 简明指南
+
+![](http://rogerdudler.github.io/git-guide/img/trees.png)
+
+* http://rogerdudler.github.io/git-guide/index.zh.html
