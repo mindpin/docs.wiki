@@ -1,4 +1,4 @@
-## @pimgeek
+## 以下资料由 @pimgeek 搜集
 
 ### Git 15 分钟上手教程（英文版）
 
@@ -51,3 +51,6 @@
 (点击右下角按钮可切换至简体及正体中文)
 
 * http://pcottle.github.io/learnGitBranching/
+
+## 以上资料由 @pimgeek 搜集
+---
