@@ -1,3 +1,7 @@
+### Happypeter - 搬进 GitHub
+
+* http://book.haoduoshipin.com/gitbeijing/
+
 ### 蒋鑫 - GitHub 权威指南
 
 * http://www.worldhello.net/gotgithub/
