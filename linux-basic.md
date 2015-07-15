@@ -8,6 +8,10 @@
 
 * http://billie66.github.io/TLCL/index.html
 
+### Unix 工具箱中文版
+
+* http://cb.vu/unixtoolbox_zh_CN.xhtml
+
 ### Shell 脚本编程 30 分钟入门
 
 * https://github.com/qinjx/30min_guides/blob/master/shell.md
