@@ -63,4 +63,30 @@
   1. 期末总结
     [url](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000/00137586810169600f39e17409a4358b1ac0d3621356287000)
 
-### Git-scm 教程
+### Pro Git 中文教程（2009 年第一版）
+
+
+![](http://git-scm.com/images/books/pro-git@2x.jpg)
+
+## 1\. 起步 [url](http://git-scm.com/book/zh/v1/%E8%B5%B7%E6%AD%A5)
+  1. 1.1
+关于版本控制
+[url](http://git-scm.com/book/zh/v1/%E8%B5%B7%E6%AD%A5-%E5%85%B3%E4%BA%8E%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6)
+  2. 1.2
+Git 简史
+[url](http://git-scm.com/book/zh/v1/%E8%B5%B7%E6%AD%A5-Git-%E7%AE%80%E5%8F%B2)
+  3. 1.3
+Git 基础
+[url](http://git-scm.com/book/zh/v1/%E8%B5%B7%E6%AD%A5-Git-%E5%9F%BA%E7%A1%80)
+  4. 1.4
+安装 Git
+[url](http://git-scm.com/book/zh/v1/%E8%B5%B7%E6%AD%A5-%E5%AE%89%E8%A3%85-Git)
+  5. 1.5
+初次运行 Git 前的配置
+[url](http://git-scm.com/book/zh/v1/%E8%B5%B7%E6%AD%A5-%E5%88%9D%E6%AC%A1%E8%BF%90%E8%A1%8C-Git-%E5%89%8D%E7%9A%84%E9%85%8D%E7%BD%AE)
+  6. 1.6
+获取帮助
+[url](http://git-scm.com/book/zh/v1/%E8%B5%B7%E6%AD%A5-%E8%8E%B7%E5%8F%96%E5%B8%AE%E5%8A%A9)
+  7. 1.7
+小结
+[url](http://git-scm.com/book/zh/v1/%E8%B5%B7%E6%AD%A5-%E5%B0%8F%E7%BB%93)
