@@ -7,6 +7,10 @@
 * http://www.worldhello.net/gotgithub/
   * github 版本库 - https://github.com/gotgit/gotgithub
 
+### GitHub 秘籍
+
+* http://snowdream86.gitbooks.io/github-cheat-sheet/content/zh/index.html
+
 ### Markdown 相关教程
 
 #### Markdown 快速入门
