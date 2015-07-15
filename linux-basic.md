@@ -56,5 +56,17 @@
 
 * http://coolshell.cn/articles/8883.html
 
+### Linux/Unix 新手和专家教程
+
+* http://coolshell.cn/articles/1042.html
+
+### 25 个 Linux 相关的网站
+
+* http://coolshell.cn/articles/701.html
+
+### Linux 命令速查
+
+* http://coolshell.cn/articles/64.html
+
 ## 以上资料由 @pimgeek 搜集
 ---
