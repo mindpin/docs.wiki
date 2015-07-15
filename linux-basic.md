@@ -8,6 +8,10 @@
 
 * http://billie66.github.io/TLCL/index.html
 
+### 鸟哥的 Linux 私房菜（基础篇）
+
+* http://vbird.dic.ksu.edu.tw/linux_basic/linux_basic.php
+
 ### Unix 工具箱中文版
 
 * http://cb.vu/unixtoolbox_zh_CN.xhtml
