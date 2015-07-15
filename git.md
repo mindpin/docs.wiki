@@ -2,6 +2,8 @@
 
 ### 廖雪峰官方网站Git教程 [url](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
 
+![](http://i.teamkn.com/i/YzSPtmcY.png)
+
   1. Git简介
     [url](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000/001373962845513aefd77a99f4145f0a2c7a7ca057e7570000)
     1. Git的诞生
