@@ -59,6 +59,9 @@
 
 * https://github.com/xirong/my-git#入门介绍资料
 
+### Git 常用命令速查表+思维导图
+
+* https://github.com/xirong/my-git/tree/master/command-handbook#说明
 
 ## 以上资料由 @pimgeek 搜集
 ---
