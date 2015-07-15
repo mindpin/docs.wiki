@@ -1,27 +1,23 @@
 ## 以下资料由 @pimgeek 搜集
 
-### Markdown 快速入门
+Markdown 快速入门  
+http://wowubuntu.com/markdown/basic.html
 
-* http://wowubuntu.com/markdown/basic.html
+Markdown 入门参考  
+https://github.com/LearnShare/Learning-Markdown
 
-### Markdown 入门参考
+Markdown 简明教程  
+http://jianshu.io/p/7bd23251da0a
 
-* https://github.com/LearnShare/Learning-Markdown
+Markdown 语法说明  
+http://wowubuntu.com/markdown/
 
-### Markdown 简明教程
+献给写作者的 Markdown 新手指南  
+http://jianshu.io/p/q81RER
 
-* http://jianshu.io/p/7bd23251da0a
-
-### Markdown 语法说明
-
-* http://wowubuntu.com/markdown/
-
-### 献给写作者的 Markdown 新手指南
-
-* http://jianshu.io/p/q81RER
-
-### Markdown 介绍
-
-* https://github.com/xirong/my-markdown
+Markdown 介绍  
+https://github.com/xirong/my-markdown
 
 ## 以上资料由 @pimgeek 搜集
+
+---
