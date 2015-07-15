@@ -1,3 +1,5 @@
+## 以下资料由 @pimgeek 搜集
+
 ### Happypeter - 搬进 GitHub
 
 * http://book.haoduoshipin.com/gitbeijing/
@@ -32,3 +34,9 @@
 #### 献给写作者的 Markdown 新手指南
 
 * http://jianshu.io/p/q81RER
+
+#### Markdown 介绍
+
+* https://github.com/xirong/my-markdown
+
+## 以上资料由 @pimgeek 搜集
