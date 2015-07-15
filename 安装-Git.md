@@ -57,6 +57,10 @@ msysgit是Windows版的Git，从[http://msysgit.github.io/][1]下载，然后按
 
 注意`git config`命令的`--global`参数，用了这个参数，表示你这台机器上所有的Git仓库都会使用这个配置，当然也可以对某个仓库指定不同的用户名和Email地址。
 
+---
+
+下一篇：[[创建版本库]]
+
 [0]: http://brew.sh/
 [1]: http://msysgit.github.io/
 [2]: /webpage/donate
