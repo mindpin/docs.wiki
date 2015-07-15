@@ -17,6 +17,7 @@
 ![](http://git-scm.com/images/books/pro-git@2x.jpg)
 
 * http://git-scm.com/book/zh/v1
+* GitBook 版本 - http://0532.gitbooks.io/progit/content/
 
 ### Git 简明指南
 
@@ -51,6 +52,16 @@
 (点击右下角按钮可切换至简体及正体中文)
 
 * http://pcottle.github.io/learnGitBranching/
+
+### 猴子都能懂的 GIT 入门
+
+* http://backlogtool.com/git-guide/cn/
+
+### Git Cheatsheet
+
+* https://github.com/flyhigher139/Git-Cheat-Sheet
+
+### 
 
 ## 以上资料由 @pimgeek 搜集
 ---
