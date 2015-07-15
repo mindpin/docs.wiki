@@ -17,8 +17,6 @@
 
 ### Git 简明指南
 
-![](http://rogerdudler.github.io/git-guide/img/trees.png)
-
 助你入门 git 的简明指南，木有高深内容 ;)
 
 * http://rogerdudler.github.io/git-guide/index.zh.html
