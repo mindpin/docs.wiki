@@ -51,5 +51,32 @@ http://coolshell.cn/articles/701.html
 Linux 命令速查  
 http://coolshell.cn/articles/64.html
 
+Unix 目录结构的来历
+http://www.ruanyifeng.com/blog/2012/02/a_history_of_unix_directory_structure.html
+
+关于 Unix 哲学
+http://www.ruanyifeng.com/blog/2009/06/unix_philosophy.html
+
+ASCII，UTF8 和 Unicode
+http://www.ruanyifeng.com/blog/2007/10/ascii_unicode_and_utf-8.html
+
+回车(CR)和换行(LF)
+http://www.ruanyifeng.com/blog/2006/04/post_213.html
+
+EOF 是什么？
+http://www.ruanyifeng.com/blog/2011/11/eof.html
+
+理解 Linux 系统负荷
+http://www.ruanyifeng.com/blog/2011/07/linux_load_average_explained.html
+
+Linux 的五个查找命令（find,locate,whereis,which,type）
+http://www.ruanyifeng.com/blog/2009/10/5_ways_to_search_for_files_using_the_terminal.html
+
+Linux 的启动流程
+http://www.ruanyifeng.com/blog/2013/08/linux_boot_process.html
+
+阮一峰的 Linux 知识笔记
+http://www.ruanyifeng.com/notes/linux/
+
 ## 以上资料由 @pimgeek 搜集
 ---
