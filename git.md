@@ -48,5 +48,16 @@ https://github.com/xirong/my-git#入门介绍资料
 Git 常用命令速查表+思维导图  
 https://github.com/xirong/my-git/tree/master/command-handbook#说明
 
+Git远程操作详解
+http://www.ruanyifeng.com/blog/2014/06/git_remote.html
+
+Git分支管理策略
+http://www.ruanyifeng.com/blog/2012/07/git.html
+
+版本控制入门，插图教程（英文网站有原始图片）
+http://www.ruanyifeng.com/blog/2008/12/a_visual_guide_to_version_control.html
+
+
+
 ## 以上资料由 @pimgeek 搜集
 ---
