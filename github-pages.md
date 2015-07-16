@@ -13,6 +13,9 @@ https://guides.github.com/features/pages/
 如何使用 github pages 搭建博客  
 http://beiyuu.com/github-pages/
 
+搭建一个免费的，无限流量的 Blog ---- github Pages 和 Jekyll 入门
+http://www.ruanyifeng.com/blog/2012/08/blogging_with_jekyll.html
+
 github page 使用向导  
 https://www.thinkful.com/learn/a-guide-to-using-github-pages/
 
