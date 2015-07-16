@@ -12,6 +12,9 @@ http://billie66.github.io/TLCL/index.html
 命令行的艺术  
 https://github.com/jlevy/the-art-of-command-line/blob/master/README-zh.md
 
+Linux 专题教程
+http://lugir.com/linux
+
 Linux 工具快速教程  
 http://linuxtools-rst.readthedocs.org/zh_CN/latest/
 
@@ -77,8 +80,6 @@ http://www.ruanyifeng.com/blog/2013/08/linux_boot_process.html
 
 Linux 服务器的初步配置流程
 http://www.ruanyifeng.com/blog/2014/03/server_setup.html
-
-
 
 ## 以上资料由 @pimgeek 搜集
 ---
