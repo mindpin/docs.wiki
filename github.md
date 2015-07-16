@@ -13,5 +13,11 @@ http://snowdream86.gitbooks.io/github-cheat-sheet/content/zh/index.html
 GitHub 使用技巧整理  
 https://github.com/xirong/my-git/blob/master/how-to-use-github.md#说明
 
+GitHub 简明教程
+http://www.yanyulin.info/pages/2013/11/github.html
+
+GitHub 详细使用教程
+http://blog.csdn.net/tangbin330/article/details/9128765
+
 ## 以上资料由 @pimgeek 搜集
 ---
