@@ -75,8 +75,10 @@ http://www.ruanyifeng.com/blog/2009/10/5_ways_to_search_for_files_using_the_term
 Linux 的启动流程
 http://www.ruanyifeng.com/blog/2013/08/linux_boot_process.html
 
-阮一峰的 Linux 知识笔记
-http://www.ruanyifeng.com/notes/linux/
+Linux 服务器的初步配置流程
+http://www.ruanyifeng.com/blog/2014/03/server_setup.html
+
+
 
 ## 以上资料由 @pimgeek 搜集
 ---
