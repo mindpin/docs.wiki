@@ -14,6 +14,9 @@ Pro Git 中文教程（2009 年第一版）
 http://git-scm.com/book/zh/v1
 http://0532.gitbooks.io/progit/content/
 
+How GitHub Uses GitHub to Build GitHub  
+http://zachholman.com/talk/how-github-uses-github-to-build-github/
+
 Git 简明指南  
 助你入门 git 的简明指南，木有高深内容 ;)  
 http://rogerdudler.github.io/git-guide/index.zh.html
@@ -21,6 +24,13 @@ http://rogerdudler.github.io/git-guide/index.zh.html
 沉浸式学 Git  
 沉浸式学 Git 是一份强调通过实践来掌握 Git 基础用法的指南。本书包含 52 个实验，这些实验经过精心设计，篇幅皆十分短小，只需几分钟时间便可完成。对于想要快速学习 Git 的朋友而言，这是一本不可多得的好书。  
 http://igit.linuxtoy.org/index.html
+
+GitHub官方入门教学视频
+http://www.stuq.org/course/detail/969
+
+Git/Github使用方法小记  
+http://artori.us/git-github-usage/
+
 
 通过游戏学 Git  
 https://github.com/Gazler/githug
@@ -37,6 +47,7 @@ http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/zh_cn/
 Learn Git Branching 教程（英文版 - 点击右下角按钮可切换至简体及正体中文)    
 http://pcottle.github.io/learnGitBranching/
 
+
 猴子都能懂的 GIT 入门  
 http://backlogtool.com/git-guide/cn/
 
@@ -45,6 +56,10 @@ https://github.com/flyhigher139/Git-Cheat-Sheet
 
 git视频及对初学者的学习建议
 http://herry2013git.blog.163.com/blog/static/21956801120144810133569/
+
+Git 简单入门教程
+http://www.yanyulin.info/pages/2014/07/git_simple.html
+
 
 Git 基本用法
 http://lugir.com/git-basic.html
