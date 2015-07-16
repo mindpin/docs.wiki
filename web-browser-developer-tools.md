@@ -3,4 +3,7 @@
 浏览器开发工具的秘密  
 http://jinlong.github.io/2013/08/29/devtoolsecrets/
 
+Firebug 入门指南
+http://www.ruanyifeng.com/blog/2008/06/firebug_tutorial.html
+
 ## 以上资料由 @pimgeek 搜集
