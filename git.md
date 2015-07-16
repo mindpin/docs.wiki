@@ -40,6 +40,9 @@ http://backlogtool.com/git-guide/cn/
 Git Cheatsheet  
 https://github.com/flyhigher139/Git-Cheat-Sheet
 
+git视频及对初学者的学习建议
+http://herry2013git.blog.163.com/blog/static/21956801120144810133569/
+
 Git 基本用法
 http://lugir.com/git-basic.html
 
