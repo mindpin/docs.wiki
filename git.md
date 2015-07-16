@@ -57,7 +57,11 @@ http://www.ruanyifeng.com/blog/2012/07/git.html
 版本控制入门，插图教程（英文网站有原始图片）
 http://www.ruanyifeng.com/blog/2008/12/a_visual_guide_to_version_control.html
 
+Git 教程中文翻译
+http://www.cnblogs.com/zhangjing230/archive/2012/05/09/2489745.html
 
+10 篇写给 Git 初学者的最佳教程
+http://paranimage.com/best-git-tutoritals-for-beginners/
 
 ## 以上资料由 @pimgeek 搜集
 ---
