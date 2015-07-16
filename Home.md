@@ -1,3 +1,5 @@
+这里是一些参考资料汇总，正在不断更新整理之中
+
 [[git]] / [[github]] / [[github pages]]  
 [[markdown]]  
 [[virtualbox]] / [[vagrant]]  
@@ -13,3 +15,9 @@
 TIPS & FAQ
 
 [[jquery 小技巧]]
+
+------------
+
+开发方面
+
+[[mongoid]]
