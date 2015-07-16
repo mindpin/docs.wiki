@@ -22,6 +22,9 @@ http://rogerdudler.github.io/git-guide/index.zh.html
 沉浸式学 Git 是一份强调通过实践来掌握 Git 基础用法的指南。本书包含 52 个实验，这些实验经过精心设计，篇幅皆十分短小，只需几分钟时间便可完成。对于想要快速学习 Git 的朋友而言，这是一本不可多得的好书。  
 http://igit.linuxtoy.org/index.html
 
+通过游戏学 Git  
+https://github.com/Gazler/githug
+
 Git Community Book 中文版  
 http://gitbook.liuhui998.com/
 
