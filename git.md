@@ -3,7 +3,7 @@
 Git 15 分钟上手教程（英文版）  
 https://try.github.io
 
-15分钟学会使用Git和远程代码库（Bitbucket）
+15分钟学会使用Git和远程代码库（Bitbucket）  
 http://www.ituring.com.cn/article/details/65563
 
 廖雪峰官方网站Git教程  
@@ -25,7 +25,7 @@ http://rogerdudler.github.io/git-guide/index.zh.html
 沉浸式学 Git 是一份强调通过实践来掌握 Git 基础用法的指南。本书包含 52 个实验，这些实验经过精心设计，篇幅皆十分短小，只需几分钟时间便可完成。对于想要快速学习 Git 的朋友而言，这是一本不可多得的好书。  
 http://igit.linuxtoy.org/index.html
 
-GitHub官方入门教学视频
+GitHub官方入门教学视频  
 http://www.stuq.org/course/detail/969
 
 Git/Github使用方法小记  
@@ -54,23 +54,23 @@ http://backlogtool.com/git-guide/cn/
 Git Cheatsheet  
 https://github.com/flyhigher139/Git-Cheat-Sheet
 
-git视频及对初学者的学习建议
+git视频及对初学者的学习建议  
 http://herry2013git.blog.163.com/blog/static/21956801120144810133569/
 
-Git 简单入门教程
+Git 简单入门教程  
 http://www.yanyulin.info/pages/2014/07/git_simple.html
 
 
-Git 基本用法
+Git 基本用法  
 http://lugir.com/git-basic.html
 
-Git 教程中文翻译
+Git 教程中文翻译  
 http://www.cnblogs.com/zhangjing230/archive/2012/05/09/2489745.html
 
-Git 中文教程
+Git 中文教程  
 http://www.open-open.com/lib/view/open1328928294702.html
 
-Git与Github入门资料
+Git与Github入门资料  
 http://www.yangzhiping.com/tech/git.html
 
 Git 入门介绍资料  
@@ -79,19 +79,19 @@ https://github.com/xirong/my-git#入门介绍资料
 Git 常用命令速查表+思维导图  
 https://github.com/xirong/my-git/tree/master/command-handbook#说明
 
-Git远程操作详解
+Git远程操作详解  
 http://www.ruanyifeng.com/blog/2014/06/git_remote.html
 
-Git分支管理策略
+Git分支管理策略  
 http://www.ruanyifeng.com/blog/2012/07/git.html
 
-版本控制入门，插图教程（英文网站有原始图片）
+版本控制入门，插图教程（英文网站有原始图片）  
 http://www.ruanyifeng.com/blog/2008/12/a_visual_guide_to_version_control.html
 
-10 篇写给 Git 初学者的最佳教程
+10 篇写给 Git 初学者的最佳教程  
 http://paranimage.com/best-git-tutoritals-for-beginners/
 
-Git 使用指南
+Git 使用指南  
 http://wenku.baidu.com/view/55369c1252d380eb62946d58.html
 
 ## 以上资料由 @pimgeek 搜集
