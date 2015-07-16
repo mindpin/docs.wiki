@@ -47,6 +47,9 @@ http://www.cnblogs.com/zhangjing230/archive/2012/05/09/2489745.html
 Git 中文教程
 http://www.open-open.com/lib/view/open1328928294702.html
 
+Git与Github入门资料
+http://www.yangzhiping.com/tech/git.html
+
 Git 入门介绍资料  
 https://github.com/xirong/my-git#入门介绍资料
 
@@ -64,6 +67,9 @@ http://www.ruanyifeng.com/blog/2008/12/a_visual_guide_to_version_control.html
 
 10 篇写给 Git 初学者的最佳教程
 http://paranimage.com/best-git-tutoritals-for-beginners/
+
+Git 使用指南
+http://wenku.baidu.com/view/55369c1252d380eb62946d58.html
 
 ## 以上资料由 @pimgeek 搜集
 ---
