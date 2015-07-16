@@ -81,5 +81,11 @@ http://www.ruanyifeng.com/blog/2013/08/linux_boot_process.html
 Linux 服务器的初步配置流程
 http://www.ruanyifeng.com/blog/2014/03/server_setup.html
 
+Make 命令教程  
+http://www.ruanyifeng.com/blog/2015/02/make.html
+
+使用 Make 构建网站  
+http://www.ruanyifeng.com/blog/2015/03/build-website-with-make.html
+
 ## 以上资料由 @pimgeek 搜集
 ---
