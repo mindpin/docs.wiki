@@ -38,6 +38,9 @@ http://backlogtool.com/git-guide/cn/
 Git Cheatsheet  
 https://github.com/flyhigher139/Git-Cheat-Sheet
 
+Git 基本用法
+http://lugir.com/git-basic.html
+
 Git 教程中文翻译
 http://www.cnblogs.com/zhangjing230/archive/2012/05/09/2489745.html
 
