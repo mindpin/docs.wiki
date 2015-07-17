@@ -19,5 +19,10 @@ http://www.yanyulin.info/pages/2013/11/github.html
 GitHub 详细使用教程
 http://blog.csdn.net/tangbin330/article/details/9128765
 
+GitHub秘籍，为你解读Git与Github酷而少知的功能  
+http://www.xuanfengge.com/github-cheats.html
+
+
+
 ## 以上资料由 @pimgeek 搜集
 ---
