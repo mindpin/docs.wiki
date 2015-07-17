@@ -94,5 +94,8 @@ http://paranimage.com/best-git-tutoritals-for-beginners/
 Git 使用指南  
 http://wenku.baidu.com/view/55369c1252d380eb62946d58.html
 
+通过示例学习Git内部构造（译）
+http://blog.xiayf.cn/2013/09/28/learning-git-internals-by-example/
+
 ## 以上资料由 @pimgeek 搜集
 ---
