@@ -9,6 +9,9 @@ http://www.linuxidc.com/Linux/2012-09/69826.htm
 Sublime Text 手冊  
 http://docs.sublimetext.tw/
 
+Sublime Text 3 使用心得  
+http://ce.sysu.edu.cn/hope/Item.aspx?id=106853
+
 Sublime Text 3 安裝教學  
 http://slides.com/estellewang/sublime-text-3
 
