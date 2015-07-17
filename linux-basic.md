@@ -112,6 +112,18 @@ commandlinefu.com
 频繁使用的命令片段集合  
 http://www.commandlinefu.com/commands/matching/awk/YXdr/sort-by-votes
 
+11个让你吃惊的 Linux 终端命令  
+http://blog.jobbole.com/86948/
+
+Bash 快捷键大全  
+http://blog.jobbole.com/87779/
+
+Tmux 入门介绍  
+http://blog.jobbole.com/87278/
+
+Tmux 速成教程：技巧和调整  
+http://blog.jobbole.com/87584/
+
 
 ## 以上资料由 @pimgeek 搜集
 ---
