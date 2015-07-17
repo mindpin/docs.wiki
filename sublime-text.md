@@ -62,6 +62,9 @@ http://my.oschina.net/liu-xuewei/blog/325599
 Sublime Text2 完美工作流  
 http://my.oschina.net/iPartoo/blog/90533
 
+A Quick Guide to Sublime Text  
+http://jennifermann.ghost.io/a-quick-guide-to-sublime-text/
+
 
 
 
