@@ -12,7 +12,7 @@ http://billie66.github.io/TLCL/index.html
 命令行的艺术  
 https://github.com/jlevy/the-art-of-command-line/blob/master/README-zh.md
 
-Linux 专题教程
+Linux 专题教程  
 http://lugir.com/linux
 
 Linux 工具快速教程  
@@ -26,6 +26,9 @@ http://cb.vu/unixtoolbox_zh_CN.xhtml
 
 Linux Shell 十三问  
 https://github.com/wzb56/13_questions_of_shell
+
+Linux 大学教程  
+http://su1216.iteye.com/blog/1612530
 
 Shell 脚本编程 30 分钟入门  
 https://github.com/qinjx/30min_guides/blob/master/shell.md
