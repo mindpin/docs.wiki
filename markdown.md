@@ -21,6 +21,11 @@ https://github.com/xirong/my-markdown
 Markdown 学习笔记  
 http://my.oschina.net/feixiao/blog/352013
 
+Markdown标记语言的用处  
+http://www.xuanfengge.com/markdown-markup-language-use.html
+
+
+
 ## 以上资料由 @pimgeek 搜集
 
 ---
