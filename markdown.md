@@ -21,14 +21,6 @@ https://github.com/xirong/my-markdown
 Markdown 学习笔记  
 http://my.oschina.net/feixiao/blog/352013
 
-Sublime Text 全程指南  
-http://zh.lucida.me/blog/sublime-text-complete-guide/
-
-Sublime Text 2 - 代码编辑器！程序员必备神器！  
-http://bbs.html5cn.org/forum.php?mod=viewthread&tid=8887
-http://bbs.html5cn.org/forum.php?mod=viewthread&tid=8888
-http://bbs.html5cn.org/forum.php?mod=viewthread&tid=8889
-
 ## 以上资料由 @pimgeek 搜集
 
 ---
