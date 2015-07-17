@@ -44,5 +44,26 @@ http://bbs.html5cn.org/forum.php?mod=viewthread&tid=11378
 前端开发工具技巧介绍—Sublime篇  
 http://www.imooc.com/view/40?from=oschina
 
+sublime Text 3实用功能和常用快捷键收集  
+http://www.cnblogs.com/lanxuezaipiao/p/4151095.html
+
+Sublime Text 2 - 性感无比的代码编辑器！程序员必备神器！  
+http://www.iplaysoft.com/sublimetext.html
+
+开发人员常用的10个Sublime Text插件  
+http://my.oschina.net/lilinzero/blog/196525
+
+Sublime Text配置和使用技巧  
+http://my.oschina.net/u/2274721/blog/404077
+
+实用SublimeText插件介绍与使用演示  
+http://my.oschina.net/liu-xuewei/blog/325599
+
+Sublime Text2 完美工作流  
+http://my.oschina.net/iPartoo/blog/90533
+
+
+
+
 ## 以上资料由 @pimgeek 搜集
 ----
