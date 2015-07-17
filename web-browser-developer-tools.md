@@ -11,6 +11,7 @@ http://www.xuanfengge.com/front-end-companion-a-browser-internal-workings.html
 
 Chrome快捷键  
 http://www.xuanfengge.com/chrome-shortcut.html
+http://www.xuanfengge.com/windows-shortcut-keys-more-convenient-to-operate.html （Windows 快捷键）
 
 chrome developer tool 调试技巧  
 http://ued.taobao.org/blog/2012/06/debug-with-chrome-dev-tool/
