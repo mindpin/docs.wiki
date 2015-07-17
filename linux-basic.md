@@ -12,6 +12,9 @@ http://billie66.github.io/TLCL/index.html
 命令行的艺术  
 https://github.com/jlevy/the-art-of-command-line/blob/master/README-zh.md
 
+李骥平 - Git 学习教程  
+http://fsjoy.blog.51cto.com/318484/244397
+
 Linux 专题教程  
 http://lugir.com/linux
 
