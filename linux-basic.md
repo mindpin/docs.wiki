@@ -24,6 +24,9 @@ http://linuxtools-rst.readthedocs.org/zh_CN/latest/
 鸟哥的 Linux 私房菜（基础篇）  
 http://vbird.dic.ksu.edu.tw/linux_basic/linux_basic.php
 
+Linux 入门公开课 
+https://lug.ustc.edu.cn/OpenCourse/
+
 Unix 工具箱中文版  
 http://cb.vu/unixtoolbox_zh_CN.xhtml
 
@@ -47,6 +50,9 @@ http://coolshell.cn/articles/9104.html
 
 Awk 简明教程  
 http://coolshell.cn/articles/9070.html
+
+AWK工具简介  
+http://blog.csdn.net/tesge/article/details/64082
 
 应该知道的 Linux 技巧  
 http://coolshell.cn/articles/8883.html
@@ -96,6 +102,15 @@ http://www.ruanyifeng.com/blog/2015/03/build-website-with-make.html
 [PDF] Linux 命令快速参考 (LinOxide)  
 http://linoxide.com/doc/linux_command_shelf_pdf_ver1_1.pdf
 
+The Bash Guide  
+http://guide.bash.academy/
+
+My favourite Zsh features  
+http://code.joejag.com/2014/why-zsh.html
+
+commandlinefu.com
+频繁使用的命令片段集合  
+http://www.commandlinefu.com/commands/matching/awk/YXdr/sort-by-votes
 
 
 ## 以上资料由 @pimgeek 搜集
