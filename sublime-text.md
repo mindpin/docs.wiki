@@ -18,5 +18,16 @@ http://slides.com/estellewang/sublime-text-3
 Sublime Text 3 新手上路：必要的安裝、設定與基本使用教學  
 http://blog.miniasp.com/post/2014/01/07/Useful-tool-Sublime-Text-3-Quick-Start.aspx
 
+Sublime Text 全程指南  
+http://zh.lucida.me/blog/sublime-text-complete-guide/
+
+Sublime Text 2 - 代码编辑器！程序员必备神器！  
+http://bbs.html5cn.org/forum.php?mod=viewthread&tid=8887
+http://bbs.html5cn.org/forum.php?mod=viewthread&tid=8888
+http://bbs.html5cn.org/forum.php?mod=viewthread&tid=8889
+
+全栈开发必备的10款 Sublime Text 插件  
+http://bbs.html5cn.org/forum.php?mod=viewthread&tid=85020&highlight=sublime
+
 ## 以上资料由 @pimgeek 搜集
 ----
