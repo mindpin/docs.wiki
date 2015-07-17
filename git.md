@@ -31,7 +31,6 @@ http://www.stuq.org/course/detail/969
 Git/Github使用方法小记  
 http://artori.us/git-github-usage/
 
-
 通过游戏学 Git  
 https://github.com/Gazler/githug
 
@@ -58,7 +57,6 @@ http://herry2013git.blog.163.com/blog/static/21956801120144810133569/
 
 Git 简单入门教程  
 http://www.yanyulin.info/pages/2014/07/git_simple.html
-
 
 Git 基本用法  
 http://lugir.com/git-basic.html
@@ -99,7 +97,8 @@ http://blog.xiayf.cn/2013/09/28/learning-git-internals-by-example/
 Build GIT - Learn GIT  
 http://kushagragour.in/blog/2014/01/build-git-learn-git/
 
-
+Git pretty  
+http://justinhileman.info/article/git-pretty/
 
 ## 以上资料由 @pimgeek 搜集
 ---
