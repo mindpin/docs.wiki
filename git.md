@@ -94,6 +94,13 @@ http://wenku.baidu.com/view/55369c1252d380eb62946d58.html
 通过示例学习Git内部构造（译）
 http://blog.xiayf.cn/2013/09/28/learning-git-internals-by-example/
 
+Git版本控制与工作流
+http://blog.jobbole.com/87410/
+
+Git 教程汇总 - 程序员的资料库  
+http://codecloud.net/category/teach/git-tech
+
+
 Build GIT - Learn GIT  
 http://kushagragour.in/blog/2014/01/build-git-learn-git/
 
