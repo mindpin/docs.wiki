@@ -1,5 +1,17 @@
 ## 以下资料由 @pimgeek 搜集
 
+Chrome调试工具developer tool技巧  
+http://www.xuanfengge.com/chrome-developer-debugging-tool-tool-tips.html
+
+Chrome 开发者工具(DevTools)中所有快捷方式列表  
+http://www.xuanfengge.com/chrome-developer-tools-devtools-list-all-shortcuts-in.html
+
+浏览器内部工作原理  
+http://www.xuanfengge.com/front-end-companion-a-browser-internal-workings.html
+
+Chrome快捷键  
+http://www.xuanfengge.com/chrome-shortcut.html
+
 chrome developer tool 调试技巧  
 http://ued.taobao.org/blog/2012/06/debug-with-chrome-dev-tool/
 
