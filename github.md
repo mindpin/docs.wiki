@@ -23,6 +23,15 @@ GitHub秘籍，为你解读Git与Github酷而少知的功能
 http://www.xuanfengge.com/github-cheats.html
 
 
+GitHub Cheatsheet 秘籍  
+https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md
+
+GitHub for Mac  
+https://mac.github.com/
+
+
+
+
 
 ## 以上资料由 @pimgeek 搜集
 ---
