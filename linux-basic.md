@@ -93,5 +93,10 @@ http://www.ruanyifeng.com/blog/2015/02/make.html
 使用 Make 构建网站  
 http://www.ruanyifeng.com/blog/2015/03/build-website-with-make.html
 
+[PDF] Linux 命令快速参考 (LinOxide)  
+http://linoxide.com/doc/linux_command_shelf_pdf_ver1_1.pdf
+
+
+
 ## 以上资料由 @pimgeek 搜集
 ---
