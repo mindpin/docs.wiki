@@ -27,7 +27,7 @@ http://cb.vu/unixtoolbox_zh_CN.xhtml
 Linux Shell 十三问  
 https://github.com/wzb56/13_questions_of_shell
 
-Linux 大学教程  
+Linux 大学教程学习笔记  
 http://su1216.iteye.com/blog/1612530
 
 Shell 脚本编程 30 分钟入门  
