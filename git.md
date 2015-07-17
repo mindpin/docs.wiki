@@ -47,7 +47,6 @@ http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/zh_cn/
 Learn Git Branching 教程（英文版 - 点击右下角按钮可切换至简体及正体中文)    
 http://pcottle.github.io/learnGitBranching/
 
-
 猴子都能懂的 GIT 入门  
 http://backlogtool.com/git-guide/cn/
 
@@ -96,6 +95,11 @@ http://wenku.baidu.com/view/55369c1252d380eb62946d58.html
 
 通过示例学习Git内部构造（译）
 http://blog.xiayf.cn/2013/09/28/learning-git-internals-by-example/
+
+Build GIT - Learn GIT  
+http://kushagragour.in/blog/2014/01/build-git-learn-git/
+
+
 
 ## 以上资料由 @pimgeek 搜集
 ---
