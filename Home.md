@@ -22,4 +22,5 @@ TIPS & FAQ
 
 开发方面
 
-[[mongoid]]
+[[mongoid]]  
+[[Rails项目转Rails Engine]]
