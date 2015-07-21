@@ -163,3 +163,22 @@ gem 'mindpin_buckets', github: 'destinyd/mindpin_buckets'
 //= require mindpin_buckets
 ```
 引用Rails Engine里的Assets,这里只列举了js,css也类似，就不举例了。
+
+### 5. 持续开发调试方法
+协作开发的情况下，可能会引用多个不同人写的gem，则需要将各个gem，作为git submodule,放入vendor/  
+居然可参考(https://github.com/mindpin/knowledge-camp/tree/develop/vendor)
+```ruby
+# file Gemfile
+# 图片加载的一个小工具
+gem 'simple-images',
+    :github => "mindpin/simple-images",
+    :ref => 'fc06f2b'
+    # :path => '/web/songliang/simple-images'
+
+# 获取视频文件
+gem 'video-fetcher',
+    :github => 'mindpin/video-fetcher',
+    :ref => '33ba889e9f01bf8b83241feccdd953f26fdb1567'
+    # :path => '/web/songliang/video-fetcher'
+```
+测试时，注释掉 github, 使用path形式，即可方便查看gem修改后的结果。
