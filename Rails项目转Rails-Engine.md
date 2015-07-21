@@ -1,0 +1,165 @@
+## Rails Engine简介
+Rails Engine其实说白了就是一个Gem。Rails可以通过引用这个Gem，将其实现的功能，轻松的加入到Rails现有工程内。
+
+## 如何将Rails项目转为Rails Engine？
+### 1. 创建一个Gem
+```ruby
+bundle gem Gem名称
+```
+Gem名称尽可能为一个简短、未被使用过的单词，且最好能形象表达功能。
+
+
+### 2. 给Gem加入Rails Engine功能
+gemspec文件添加依赖
+```ruby
+# file gem名称.gemspec
+# Gem::Specification.new do |spec| 内添加
+  spec.add_development_dependency 'actionpack', '~> 4.2.0'
+  spec.add_development_dependency 'activesupport', '~> 4.2.0'
+  
+  spec.add_development_dependency 'jquery-rails', '>= 3.1.0'
+  spec.add_development_dependency 'uglifier'
+
+```
+
+创建rails Engine文件
+```ruby
+# file lib/gem名称/rails.rb
+module GemNamespacing
+  class Engine < ::Rails::Engine
+    isolate_namespace MindpinBuckets
+  end
+end
+ 
+```
+
+引用rails Engine
+```ruby
+# file lib/gem名称.rb
+# 在最后添加
+
+require 'gem名称/rails'
+```
+
+### 3. 将功能转入Gem
+现在可以按Rails项目的结构，将各东西转入到Gem内（app/*, config/*），但是要注意的是，**所有东西都必须加上命名空间**，主要为目录、类、路由等。
+
+例如(https://github.com/mindpin/mindpin_buckets)
+```ruby
+# file app/controllers/mindpin_buckets/buckets_controller.rb
+class MindpinBuckets::BucketsController < ::ApplicationController
+  skip_before_filter :verify_authenticity_token
+  before_filter :authenticate_user!
+
+  def index
+    begin 
+      buckets = collection
+      if params[:resource_ids].blank?
+        render json: {
+          action: "get_buckets",
+          result: buckets.map{ |bucket|
+            {
+              id: bucket.id.to_s,
+              name: bucket.name,
+              desc: bucket.desc
+            }
+          }
+        }
+      else
+        resource_ids =  params[:resource_ids]
+        result = {
+          action: "get_resources_buckets",
+          result: resource_ids.map do |resource_id|
+            {
+              id: resource_id, 
+              buckets:
+              buckets.map do |bucket|
+                {
+                  id: bucket.id.to_s,
+                  name: bucket.name,
+                  desc: bucket.desc,
+                  added: get_resource(resource_id) ? bucket.include_resource?(get_resource(resource_id)) : false
+                }
+              end
+            }
+          end
+        }
+
+        render json: result
+      end
+    rescue
+      render json: {error: "unknowns"}, status: 500
+    end
+  end
+
+  def create
+    begin 
+      name = params[:name]
+      desc = params[:desc]
+      @bucket = bucket_start.create name: name, desc: desc
+      render json: {
+        action: "create_bucket",
+        result: {
+          id: @bucket.id.to_s,
+          name: @bucket.name,
+          desc: @bucket.desc
+        }
+      }
+    rescue
+      render json: {error: "unknowns"}, status: 500
+    end
+  end
+
+  protected
+  def get_bucket_type
+    params[:bucket_type]
+  end
+
+  def bucket_start
+    current_user.send(get_bucket_type.downcase.pluralize)
+  end
+
+  def collection
+    bucket_start.all
+  end
+
+  def get_resource(resource_id)
+    return nil if params[:resource_type].blank?
+    params[:resource_type].humanize.constantize.find resource_id
+  end
+end
+
+```
+此controller添加了gem命名空间，所以路径也有所变化。
+
+```ruby
+# file config/routes.rb
+MindpinBuckets::Engine.routes.draw do
+  get '/buckets' => 'buckets#index', as: :buckets
+  post '/buckets' => 'buckets#create'
+  get '/bucketings' => 'bucketings#index', as: :bucketings
+  post '/bucketings' => 'bucketings#create'
+  delete '/bucketings' => 'bucketings#destroy'
+end
+```
+路由的路径没变，但是也加上了命名空间。
+
+### 4. 集成进Rails项目当中
+作为gem，第一步，肯定是要将其写入Gemfile。（具体项目，参考：https://github.com/mindpin/mindpin_buckets_demo ）
+```ruby
+# file Gemfile
+gem 'mindpin_buckets', github: 'destinyd/mindpin_buckets'
+```
+
+```ruby
+# file config/routes.rb
+# Rails.application.routes.draw do
+  mount MindpinBuckets::Engine => '/', :as => 'aaa'
+# end
+```
+路由引用也就这么简单，还可以根据需对路径什么的做设置。
+
+```js
+//= require mindpin_buckets
+```
+引用Rails Engine里的Assets,这里只列举了js,css也类似，就不举例了。
