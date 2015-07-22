@@ -21,7 +21,8 @@ github wiki 不一定需要在线编写。
 
   ![](http://i.teamkn.com/i/mDg8Q7vz.png)
 
-  用任何编辑器就可以自由编辑了。语法就是 markdown，和在线编辑并没有区别。
+  用任何编辑器就可以自由编辑了。语法就是 markdown，和在线编辑并没有区别。  
+  当文件名（词条名）有一些特殊字符时，会有特定的命名规则，[参考这里](https://help.github.com/articles/adding-and-editing-wiki-pages-locally/#creating-your-wiki-page-title)
 
 - **第三步，提交回 github**
 
