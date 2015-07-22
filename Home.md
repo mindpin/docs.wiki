@@ -28,13 +28,19 @@
 
 -------------
 
+- 文档撰写
+  - [[markdown]]  
+  - [[github wiki]]
+    - [[使用 git 简化 github wiki 的编写]]
+
+-------------
+
 - TIPS & FAQ
   - [[jquery 小技巧]]
 
 --------------
 
 - 未归类
-  - [[markdown]]  
   - [[新成员训练建议]]
   - [[一些招聘网站]]
   - [KC相关资料](https://github.com/mindpin/knowledge-camp/wiki)
