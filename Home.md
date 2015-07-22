@@ -37,3 +37,4 @@
   - [[markdown]]  
   - [[新成员训练建议]]
   - [[一些招聘网站]]
+  - [KC相关资料](https://github.com/mindpin/knowledge-camp/wiki)
