@@ -44,3 +44,10 @@
   - [[新成员训练建议]]
   - [[一些招聘网站]]
   - [KC相关资料](https://github.com/mindpin/knowledge-camp/wiki)
+
+  - 新型数据库
+    - [[RethinkDB]]
+
+  - 开发理念
+    - http://www.reactivemanifesto.org/  
+      响应式宣言
