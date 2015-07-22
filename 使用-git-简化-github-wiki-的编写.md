@@ -5,6 +5,8 @@ github wiki 不一定需要在线编写。
 
 采用简单的步骤就可以做到在本地撰写 github wiki.
 
+------------
+
 - **第一步，将指定项目的 wiki 作为代码 clone 到本地。**  
   打开任何项目的 wiki 页，例如 https://github.com/mindpin/docs/wiki
   
