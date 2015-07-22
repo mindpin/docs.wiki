@@ -1,26 +1,34 @@
-这里是一些参考资料汇总，正在不断更新整理之中
+这里是一些参考资料，基本都是网址链接，按照不同的用途去区分的  
+大家可以点进去获取查看这些参考资料，也可以继续补充 ~  
+要补充的时候告诉宋亮一声就好  
 
-Bootcamp
+----------
 
-[[git]] / [[github]] / [[github pages]]  
-[[markdown]]  
-[[virtualbox]] / [[vagrant]]  
-[[sublime text]] / [[atom]]  
-[[web browser developer tools]]  
-[[heroku]] / [[cloud9]]  
-[[putty]] / [[pietty]]  
-[[linux basic]]  
+团队新成员必读
 
+- 工具和开发环境
+  - 版本控制和代码管理
+    - [[git]] / [[github]] / [[github pages]]  
+  - 开发工具
+    - [[sublime text]] / [[atom]]  
+    - [[web browser developer tools]]  
+  - 虚拟机和相关工具
+    - [[virtualbox]] / [[vagrant]]  
+    - [[putty]] / [[pietty]]  
+  - 操作系统
+    - [[linux basic]]  
+  - 演示环境
+    - [[github pages]] / [[heroku]] / [[cloud9]]  
 
-------------
+- 开发技术和规范
+  - 数据库
+    - [[mongodb]] / [[mongoid]]  
 
-TIPS & FAQ
+  - 集成方法
+    - [[Rails项目转Rails Engine]]
 
-[[jquery 小技巧]]
+- TIPS & FAQ
+  - [[jquery 小技巧]]
 
-------------
-
-开发方面
-
-[[mongoid]]  
-[[Rails项目转Rails Engine]]
+- 未归类
+  - [[markdown]]  
