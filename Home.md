@@ -8,27 +8,32 @@
 
 - 工具和开发环境
   - 版本控制和代码管理
-    - [[git]] / [[github]] / [[github pages]]  
+    - [[git]] / [[github]] / [[github pages]]
   - 开发工具
-    - [[sublime text]] / [[atom]]  
-    - [[web browser developer tools]]  
+    - [[sublime text]] / [[atom]]
+    - [[web browser developer tools]]
   - 虚拟机和相关工具
-    - [[virtualbox]] / [[vagrant]]  
-    - [[putty]] / [[pietty]]  
+    - [[virtualbox]] / [[vagrant]]
+    - [[putty]] / [[pietty]]
   - 操作系统
-    - [[linux basic]]  
+    - [[linux basic]]
   - 演示环境
-    - [[github pages]] / [[heroku]] / [[cloud9]]  
+    - [[github pages]] / [[heroku]] / [[cloud9]]
+
+------------------
 
 - 开发技术和规范
   - 数据库
-    - [[mongodb]] / [[mongoid]]  
-
+    - [[mongodb]] / [[mongoid]]
   - 集成方法
     - [[Rails项目转Rails Engine]]
 
+-------------
+
 - TIPS & FAQ
   - [[jquery 小技巧]]
+
+--------------
 
 - 未归类
   - [[markdown]]  
