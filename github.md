@@ -38,5 +38,8 @@ https://github.com/mindpin/tech-exp/issues/2
 经验分享：怎样使用 github issue 来进行知识分享  
 https://github.com/mindpin/tech-exp/issues/1
 
+http://aasen.in/github_globe/ github全球用户分布的3D信息图  
+https://github.com/mindpin/tech-exp/issues/53
+
 ## 以上资料由 @pimgeek 搜集
 ---
