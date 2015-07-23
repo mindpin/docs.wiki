@@ -145,6 +145,9 @@ end
 路由的路径没变，但是也加上了命名空间。
 
 ### 4. 集成进Rails项目当中
+转为Gem的过程，都避免不了实际测试（特别是涉及前途交互的组件），我们需要自己新建一个Rails Demo项目做测试。  
+新建项目的知识就不重复了，可以直接新建（新手推荐）。也可以使用DD定制的[rails-composer](https://github.com/destinyd/rails-composer)，快速创建Mindpin常用环境的Rails项目。
+
 作为gem，第一步，肯定是要将其写入Gemfile。（具体项目，参考：https://github.com/mindpin/mindpin_buckets_demo ）
 ```ruby
 # file Gemfile
