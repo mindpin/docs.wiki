@@ -100,12 +100,14 @@ http://blog.jobbole.com/87410/
 Git 教程汇总 - 程序员的资料库  
 http://codecloud.net/category/teach/git-tech
 
-
 Build GIT - Learn GIT  
 http://kushagragour.in/blog/2014/01/build-git-learn-git/
 
 Git pretty  
 http://justinhileman.info/article/git-pretty/
+
+新鲜物: git快捷命令集 - legit  
+https://github.com/mindpin/tech-exp/issues/8
 
 ## 以上资料由 @pimgeek 搜集
 ---
