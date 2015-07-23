@@ -45,6 +45,7 @@
 - 未归类
   - [[新成员训练建议]]
   - [[一些招聘网站]]
+  - [[一些Web开发相关教程]]
   - [KnowledgeCamp 相关资料](https://github.com/mindpin/knowledge-camp/wiki)
   - [Teamkn 相关资料](https://github.com/mindpin/teamkn/wiki)
   - 新型数据库
