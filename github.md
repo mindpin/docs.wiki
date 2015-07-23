@@ -29,9 +29,14 @@ https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md
 GitHub for Mac  
 https://mac.github.com/
 
+经验分享：怎样使用 github issue 来进行技术提问  
+https://github.com/mindpin/tech-exp/issues/3
 
+经验分享：怎样在一个 Github Issue 里引用另一个 Issue  
+https://github.com/mindpin/tech-exp/issues/2
 
-
+经验分享：怎样使用 github issue 来进行知识分享  
+https://github.com/mindpin/tech-exp/issues/1
 
 ## 以上资料由 @pimgeek 搜集
 ---
