@@ -4,3 +4,7 @@
 https://github.com/mindpin/tech-exp/issues/7
 
 ## 以上资料由 @pimgeek 汇总
+
+
+入门
+http://segmentfault.com/a/1190000002645737
