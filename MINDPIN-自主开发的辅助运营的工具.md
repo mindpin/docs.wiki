@@ -5,4 +5,4 @@
     - https://github.com/mindpin/problems/issues/12
 - 工具开发
   - 知乎热门问题抓取脚本
-    - http://markdown.4ye.me/C67FFCou/3 （文档中内附实际操作方法）
+    - http://markdown.4ye.me/C67FFCou/3 （文档中内附操作步骤）
