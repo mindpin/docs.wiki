@@ -18,8 +18,8 @@ github-flow 是 github 团队建议的一种策略
 - 介绍网页网址是：  
   https://guides.github.com/introduction/flow/index.html  
 
-- 中文翻译：  
-  http://ben7th.github.io/github-flow-guide-cn/
+- **中文翻译：**  
+  **http://ben7th.github.io/github-flow-guide-cn/**
 
 - 另一篇介绍文章：  
   http://scottchacon.com/2011/08/31/github-flow.html  
