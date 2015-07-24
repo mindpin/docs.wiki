@@ -19,7 +19,32 @@ github-flow 是 github 团队建议的一种策略
   https://guides.github.com/introduction/flow/index.html  
 
 - 中文翻译：  
-  TODO
+  http://ben7th.github.io/github-flow-guide-cn/
 
 - 另一篇介绍文章：  
-  http://scottchacon.com/2011/08/31/github-flow.html
+  http://scottchacon.com/2011/08/31/github-flow.html  
+
+--------------
+
+**关于单版本库策略还是多版本库策略**
+
+github 团队自己用的应该是单版本库策略，也就是所有人都不轻易去动 master 分支，要做任何修改就开新分支，然后在同一版本库的不同分支之间发 pull request 到 master 分支。
+
+而《高》一书里日本人的建议是设置一个中央版本库，其他人要修改时 fork 这个版本库然后修改，在不同的版本库之间发 pull request 到中央版本库的 master 分支。
+
+经过讨论后我们倾向于采用多版本库策略，这样比较容易控制权限。使得中央版本库的 master 分支不会轻易被改动。
+
+-------------
+
+**操作步骤**
+
+- 必须使用 github
+- 有一个中央版本库，每个参与开发的成员在各自的账号下 fork 自己的版本库。在自己的版本库里做开发。
+- 所有发布和部署操作都在中央版本库的 master 分支进行。
+- 各个开发人员在自己的版本库里怎么操作不做限制。
+- 开发过程中或开发结束后，向中央版本库发 pull request.
+- 代码评审后合并这些修改到中央版本库的 master 分支。
+- 在中央版本库的 master 分支进行持续集成。
+- 要发布时，在中央版本库另创建发布分支，进行预部署，人工测试等工作。
+- 在这个过程中，其他开发人员依然可以向中央 master 发 pull request.
+- 发布结束后，把发布分支合并回 master. 打 TAG. 然后删除发布分支。
