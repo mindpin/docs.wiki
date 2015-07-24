@@ -1,4 +1,3 @@
-# codeclimate 配置
 ### 1. 注册
 1. 点击通过github帐号注册按钮  
 ![sign up with github](http://i.teamkn.com/i/vb97yCMh.png)
