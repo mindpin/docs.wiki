@@ -27,6 +27,9 @@
     - [[mongodb]] / [[mongoid]]
   - 集成方法
     - [[Rails项目转Rails Engine]]
+    - [[travis CI 配置]]
+    - [[codeclimate 配置]]
+    - [[翻墙方法]]
 
 -------------
 
