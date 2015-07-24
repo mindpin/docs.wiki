@@ -1,4 +1,4 @@
-## 以下资料由 @pimgeek 搜集
+**以下资料由 @pimgeek 搜集**
 
 Happypeter - 搬进 GitHub  
 http://book.haoduoshipin.com/gitbeijing/
@@ -40,8 +40,9 @@ https://github.com/mindpin/tech-exp/issues/1
 https://github.com/aaasen/github_globe github全球用户分布的3D信息图  
 https://github.com/mindpin/tech-exp/issues/53
 
-## 以上资料由 @pimgeek 搜集
----
+**以上资料由 @pimgeek 搜集**
+
+---------
 
 github guides  
 https://guides.github.com/
