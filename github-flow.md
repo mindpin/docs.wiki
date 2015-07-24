@@ -14,7 +14,7 @@ http://blog.jobbole.com/76867/
 ------------
 
 github-flow 是 github 团队建议的一种策略。他的介绍网页网址是：  
-https://guides.github.com/introduction/flow/index.html
+https://guides.github.com/introduction/flow/index.html  
 中文翻译：  
 TODO
 
