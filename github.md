@@ -42,3 +42,6 @@ https://github.com/mindpin/tech-exp/issues/53
 
 ## 以上资料由 @pimgeek 搜集
 ---
+
+github guides  
+https://guides.github.com/
