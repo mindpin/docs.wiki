@@ -29,7 +29,7 @@
     - [[Rails项目转Rails Engine]]
     - [[travis CI 配置]]
     - [[codeclimate 配置]]
-    - [[翻墙方法]]
+    - [[穿越方法]]
     - [[github flow]] - 多人协作的代码合并管理策略
 
 -------------
