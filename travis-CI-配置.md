@@ -18,3 +18,12 @@ Github授权，需要确认
 
 给项目添加**.travis.yml**  
 各种语言样板，可以参考（http://docs.travis-ci.com/user/language-specific/）  
+
+push之后，可以看到任务已经开始  
+
+下图为任务完成时候的图片，可以看到任务失败  
+![任务](http://i.teamkn.com/i/iHGGyVJU.png)  
+
+点开查看原因是，从github安装gem,超过10分钟，被干掉了  
+![任务被干掉](http://i.teamkn.com/i/P4jNsOpb.png)
+
