@@ -130,7 +130,9 @@ class MindpinBuckets::BucketsController < ::ApplicationController
 end
 
 ```
-此controller添加了gem命名空间，所以路径也有所变化。
+此controller添加了gem命名空间，所以路径也有所变化（从app/controllers/buckets_controller.rb变为app/controllers/mindpin_buckets/buckets_controller.rb）  
+
+像**models/**,**views/**,**mailer/**等统统需要加上命名空间对应的路径。
 
 ```ruby
 # file config/routes.rb
