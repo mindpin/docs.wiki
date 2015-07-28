@@ -103,3 +103,45 @@ travis ci显示的还是没有变
 
 点击进入**Build History**，可以看见任务并没有开始，只能继续等等  
 ![build history](http://i.teamkn.com/i/j843FeRH.png)  
+
+一段时间后回来查看结果，如下图所示，测试通过  
+![测试通过](http://i.teamkn.com/i/wCmv4eEb.png)  
+
+点进去查看详情，最终日志如下  
+```
+14.04s$ bundle exec rake
+/home/travis/.rvm/rubies/ruby-2.2.0/bin/ruby -I/home/travis/.rvm/gems/ruby-2.2.0/gems/rspec-core-3.2.2/lib:/home/travis/.rvm/gems/ruby-2.2.0/gems/rspec-support-3.2.2/lib /home/travis/.rvm/gems/ruby-2.2.0/gems/rspec-core-3.2.2/exe/rspec --pattern spec/\*\*\{,/\*/\*\*\}/\*_spec.rb
+.......................................................
+Deprecation Warnings:
+Using `should` from rspec-expectations' old `:should` syntax without explicitly enabling the syntax is deprecated. Use the new `:expect` syntax or explicitly enable `:should` with `config.expect_with(:rspec) { |c| c.syntax = :should }` instead. Called from /home/travis/build/mindpin/TouchIdea/spec/models/infocard_spec.rb:8:in `block (3 levels) in <top (required)>'.
+If you need more of the backtrace for any of these deprecations to
+identify where to make the necessary changes, you can configure
+`config.raise_errors_for_deprecations!`, and it will turn the
+deprecation warnings into errors, giving you the full backtrace.
+1 deprecation warning total
+Finished in 7.98 seconds (files took 2.72 seconds to load)
+55 examples, 0 failures
+The command "bundle exec rake" exited with 0.
+Done. Your build exited with 0.
+```
+
+55个测试，0个失败，即全部测试通过。  
+
+附上mindpin/TouchIdea的**.travis.yml**
+```yaml
+language: ruby
+bundler_args: --without development production
+before_script: ./bin/ci/before_build.sh
+env:
+  - CI=true
+rvm:
+  - 2.1.0
+  - 2.2.0
+gemfile:
+  - Gemfile
+services:
+  - mongodb      # start mongodb
+  - redis-server  # start redis-server
+```
+
+至此，travis-ci简单配置说明结束。如果还有什么高级需求，请查看英文文档（http://docs.travis-ci.com/）
