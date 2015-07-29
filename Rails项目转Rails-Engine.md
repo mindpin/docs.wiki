@@ -204,6 +204,8 @@ end
 这东西是项目引用时候添加的，而不是在gem里面添加。
 
 ### 2
+```ruby
+# gem file app/models/user.rb
 class TaskApi::User
   include Mongoid::Document
   include ActiveModel::SecurePassword
@@ -216,3 +218,7 @@ class TaskApi::User
    has_many :tasks
    # attr_accessor  :password, :password_confirmation 
 end
+```
+这一段存在两个问题：
+1. 使用了命名空间，但是路径却不正确，应该为**app/models/task_api/user.rb**
+2. gem里面一般不会放用户相关内容，如果一定有需要，一般也是在使用的到的地方**belongs_to :user**这样，然后有主工程去处理，或者通过rake task或者rails generate之类的去操作生成。
