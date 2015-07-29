@@ -17,14 +17,94 @@ http://www.rethinkdb.com/docs/start-on-startup/
 http://www.rethinkdb.com/docs/rails/
 
 -------------------------------------------------
-# 电子书销售DEMO
+# 书销售DEMO
 
-用户登录系统后可以购买电子书，通过完成支付（模拟的支付流程）后，就可以下载购买的电子书
+# 模型设计
 
-DEMO使用 rails + RethinkDB 实现
+用户  
+```
+class User
+  include Mongoid::Document
+  include Mongoid::Timestamps
+  
+  field :email, type: String
+end
+```
 
-需要完成的逻辑包括：  
-1. 用户登录认证  
-2. 电子书列表  
-3. 用户订单（订单分为，待支付，支付成功两种状态）  
-4. 电子书下载（权限控制，支付成功的才可以下载）  
+用户账户
+```
+class UserCard
+  include NoBrainer::Document
+  include NoBrainer::Document::Timestamps
+  
+  # 用户账户余额
+  field :money_count,    :type => Integer
+  
+  field :user_id, :type => String
+end
+```
+
+书籍
+```
+class Book
+  include NoBrainer::Document
+  include NoBrainer::Document::Timestamps
+
+  field :name,        :type => String
+  
+  # 库存数量
+  field :stock_count, :type => Integer
+  
+  # 价格
+  field :price, :type => Integer
+end
+```
+
+订单
+```
+class Order
+  include NoBrainer::Document
+  include NoBrainer::Document::Timestamps
+
+  # 订单金额
+  field :price_sum,    :type => Integer
+  
+  field :user_id, :type => String
+  # 支付成功|支付失败
+  field :state,   :type => String
+  
+  has_many :order_item
+end
+
+class OrderItem
+  include NoBrainer::Document
+  include NoBrainer::Document::Timestamps
+
+  belongs_to :order
+  belongs_to :book
+  # 购买数量
+  field :count, :type => Integer
+end
+```
+
+# 需要实现的模型方法
+
+```
+user = User.first
+book1 = Book.all[0]
+book2 = Book.all[1]
+book3 = Book.all[2]
+
+# 减少 count 数量的库存
+book1.sell(count)
+
+# 查询用户账户余额
+user.money_count
+
+# 用户支付 money_count 金额
+user.pay(money_count)
+
+# 用户创建订单并尝试支付
+user.create_order(book_ids)
+
+```
