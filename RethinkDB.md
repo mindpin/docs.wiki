@@ -9,6 +9,16 @@ http://www.rethinkdb.com/docs/install/
 # 启动
 http://www.rethinkdb.com/docs/start-a-server  
 
+```
+# 启动
+rethinkdb
+
+# 如果从另外的机器访问，则
+rethinkdb --bind all
+
+# 然后从 ip:8080 访问 web 管理界面
+```
+
 
 或者作为系统服务
 http://www.rethinkdb.com/docs/start-on-startup/
