@@ -22,7 +22,7 @@ http://www.rethinkdb.com/docs/rails/
 # 模型设计
 
 用户  
-```
+```ruby
 class User
   include Mongoid::Document
   include Mongoid::Timestamps
@@ -32,7 +32,7 @@ end
 ```
 
 用户账户
-```
+```ruby
 class UserCard
   include NoBrainer::Document
   include NoBrainer::Document::Timestamps
@@ -45,7 +45,7 @@ end
 ```
 
 书籍
-```
+```ruby
 class Book
   include NoBrainer::Document
   include NoBrainer::Document::Timestamps
@@ -61,7 +61,7 @@ end
 ```
 
 订单
-```
+```ruby
 class Order
   include NoBrainer::Document
   include NoBrainer::Document::Timestamps
@@ -89,7 +89,7 @@ end
 
 # 需要实现的模型方法
 
-```
+```ruby
 user = User.first
 book1 = Book.all[0]
 book2 = Book.all[1]
@@ -108,3 +108,4 @@ user.pay(money_count)
 user.create_order(book_ids)
 
 ```
+
