@@ -189,3 +189,17 @@ gem 'video-fetcher',
     # :path => '/web/songliang/video-fetcher'
 ```
 测试时，注释掉 github, 使用path形式，即可方便查看gem修改后的结果。
+
+
+
+
+## 常见问题
+### 1 
+```ruby
+# gem file config/routes.rb
+Rails.application.routes.draw do
+  mount TaskApi::Engine => '/', :as => 'aaa'
+end
+```
+这东西是项目引用时候添加的，而不是在gem里面添加。
+
