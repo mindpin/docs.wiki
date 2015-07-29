@@ -156,18 +156,20 @@ end
 gem 'mindpin_buckets', github: 'destinyd/mindpin_buckets'
 ```
 
+下面是路由引用设置，也就是加入一行代码，还可以根据需对路径什么的做设置。  
 ```ruby
 # file config/routes.rb
 # Rails.application.routes.draw do
   mount MindpinBuckets::Engine => '/', :as => 'aaa'
 # end
 ```
-路由引用也就这么简单，还可以根据需对路径什么的做设置。
 
+引用Rails Engine里的Assets,以下为js处理方法。  
 ```js
 //= require mindpin_buckets
 ```
-引用Rails Engine里的Assets,这里只列举了js,css也类似，就不举例了。
+
+css也类似，就不举例了。
 
 ### 5. 持续开发调试方法
 协作开发的情况下，可能会引用多个不同人写的gem，则需要将各个gem，作为git submodule,放入vendor/  
