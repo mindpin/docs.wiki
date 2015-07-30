@@ -19,6 +19,8 @@
     - [[linux basic]]
   - 演示环境
     - [[github pages]] / [[heroku]] / [[cloud9]]
+  - 模板语言
+    - [[haml]]
 
 ------------------
 
