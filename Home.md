@@ -25,6 +25,8 @@
 - 开发技术和规范
   - 数据库
     - [[mongodb]] / [[mongoid]]
+  - 测试方法
+    - [[rspec]]
   - 集成方法
     - [[rails composer]]
     - [[Rails项目转Rails Engine]]
