@@ -29,7 +29,7 @@
     - [[rspec]]
   - 集成方法
     - [[rails composer]]
-    - [[Rails项目转Rails Engine]]
+    - [[可集成组件的集成规范]]
     - [[travis CI 配置]]
     - [[codeclimate 配置]]
     - [[穿越方法]]
