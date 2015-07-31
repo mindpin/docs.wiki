@@ -7,14 +7,14 @@ Rails生成项目时，可以直接通过rails composer的提示，直接在新�
 
 ## 基础配置说明
 由于是根据公司开发需要进行配置的，在这我也说下公司项目基本配置(常用gem等)的内容：  
-1. mongoid(数据库为mongodb)
-2. haml(模版)
-3. kaminari(翻页)
-4. figaro(项目配置)
-5. mina(项目部署)
-6. simple_form(表单)
-7. devise
-8. 默认只使用微博登录
+1. mongoid(数据库为mongodb)  
+2. haml(模版)  
+3. kaminari(翻页)  
+4. figaro(项目配置)  
+5. mina(项目部署)  
+6. simple_form(表单)  
+7. devise  
+8. 默认只使用微博登录  
 
 ## 使用方法
 ```
@@ -54,3 +54,6 @@ SINA_REDIRECT_URI: 'http://localhost:3000/users/auth/weibo/callback'
 3. 运行rails s即可（安装了guard的，也可以直接运行guard）
 
 就是这么简单。
+
+## 各配置引用gem情况
+待续...
