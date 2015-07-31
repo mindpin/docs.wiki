@@ -15,6 +15,7 @@ Rails生成项目时，可以直接通过rails composer的提示，直接在新�
 6. simple_form(表单)  
 7. devise  
 8. 默认只使用微博登录  
+9. Gemfile指定淘宝源  
 
 ## 使用方法
 ```
@@ -55,5 +56,25 @@ SINA_REDIRECT_URI: 'http://localhost:3000/users/auth/weibo/callback'
 
 就是这么简单。
 
-## 各配置引用gem情况
-待续...
+## 各配置情况说明
+### 全套配置
+测试: rspec  
+css框架: bootstrap3  
+其余gem:  
+1. carrierwave-mongoid
+2. mini_magick
+3. rest-client
+4. carrierwave-aliyun
+5. sidekiq
+6. cells
+7. elastic_searchable
+8. ruby-pinyin
+
+### 基础配置
+测试: 无  
+css框架: 无  
+其余gem:  
+无
+
+### 自定义配置
+以基础配置为样板，其余项提供手动选择。
