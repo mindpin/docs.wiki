@@ -39,3 +39,16 @@ rails new myapp -O -m https://raw.github.com/mindpin/rails-composer/master/compo
 ![选项5](http://i.teamkn.com/i/NSOhzsXn.png)  
 
 终于生成完项目了。
+
+## 项目运行
+1. 修改**config/application.yml**  
+需要填入新浪应用对应的KEY、SERCET以及REDIRECT_URI才能正常登录。  
+```yaml
+SINA_APP_KEY: 'test'
+SINA_APP_SERCET: 'test'
+SINA_REDIRECT_URI: 'http://localhost:3000/users/auth/weibo/callback'
+```
+
+2. 运行rails s即可（安装了guard的，也可以直接运行guard）
+
+就是这么简单。
