@@ -49,6 +49,8 @@ SINA_APP_SERCET: 'test'
 SINA_REDIRECT_URI: 'http://localhost:3000/users/auth/weibo/callback'
 ```
 
-2. 运行rails s即可（安装了guard的，也可以直接运行guard）
+2. 进入项目，运行**bundle install**
+
+3. 运行rails s即可（安装了guard的，也可以直接运行guard）
 
 就是这么简单。
