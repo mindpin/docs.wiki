@@ -113,4 +113,14 @@ https://github.com/mindpin/tech-exp/issues/8
 https://github.com/mindpin/tech-exp/issues/12
 
 ## 以上资料由 @pimgeek 搜集
+
 ---
+
+### 一些小技巧
+
+**让 git 指令输出都带有颜色**
+```shell
+git config --global color.ui auto
+git config --global color.branch auto
+git config --global color.status auto
+```
