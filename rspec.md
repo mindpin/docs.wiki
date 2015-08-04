@@ -8,6 +8,6 @@ http://rspec.info/documentation/
 ========================================
 ## pdf 资料
 1  
-https://ihower.tw/presentation/ihower-rspec.pdf
+https://ihower.tw/presentation/ihower-rspec.pdf  
 2  
 https://ihower.tw/presentation/ihower-rspec-rails.pdf
