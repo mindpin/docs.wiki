@@ -24,7 +24,8 @@ http://my.oschina.net/feixiao/blog/352013
 Markdown标记语言的用处  
 http://www.xuanfengge.com/markdown-markup-language-use.html
 
-
+可以利用 Markdown Table Generator 在表格上进行所见即所得的编辑，然后再生成 markdown 源码  
+http://www.tablesgenerator.com/markdown_tables (使用时可能需要 VPN 穿越一下)
 
 ## 以上资料由 @pimgeek 搜集
 
