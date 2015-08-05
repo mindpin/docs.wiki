@@ -10,6 +10,7 @@ http://rspec.info/documentation/
 
 ### 张文钿的 Rspec Tutorial
 1  
-http://esharedev.oss-cn-hangzhou.aliyuncs.com/ppt/ihower-rspec.pdf
+http://esharedev.oss-cn-hangzhou.aliyuncs.com/ppt/ihower-rspec.pdf  
+
 2  
 http://esharedev.oss-cn-hangzhou.aliyuncs.com/ppt/ihower-rspec-rails.pdf
