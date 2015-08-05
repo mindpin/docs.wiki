@@ -8,3 +8,6 @@ https://github.com/mindpin/tech-exp/issues/7
 
 入门
 http://segmentfault.com/a/1190000002645737
+
+ihower 的 vagrant 介绍   
+http://www.slideshare.net/ihower/vagrant-osdc
