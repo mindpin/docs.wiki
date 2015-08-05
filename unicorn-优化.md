@@ -4,3 +4,6 @@ https://github.com/blog/519-unicorn-god
 twitter 的自动监控方法  
 https://blog.twitter.com/2010/unicorn-power
 http://engineering.twitter.com/2010/03/unicorn-power.html
+
+一些相关讨论  
+https://ruby-china.org/topics/35
