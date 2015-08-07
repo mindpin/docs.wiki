@@ -78,11 +78,10 @@
   - 希望进一步了解：
     - 某个录制字符界面操作过程的服务：https://asciinema.org/  
       - 调研结果如下 - https://github.com/mindpin/problems/issues/89
-
-  - RailsCasts 典型课程(代码较简短，有网页段演示效果)
-    - [#302 In-Place Editing](http://railscasts.com/episodes/302-in-place-editing)
-    - [#244 Gravatar](http://railscasts.com/episodes/244-gravatar)
-    - [#134 Paperclip](http://railscasts.com/episodes/134-paperclip)
+    - RailsCasts 典型课程(代码较简短，有网页端演示效果)
+      - [#302 In-Place Editing](http://railscasts.com/episodes/302-in-place-editing)
+      - [#244 Gravatar](http://railscasts.com/episodes/244-gravatar)
+      - [#134 Paperclip](http://railscasts.com/episodes/134-paperclip)
 
   - [[ruby 优化]]
 
