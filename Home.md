@@ -80,8 +80,11 @@
       - 调研结果如下 - https://github.com/mindpin/problems/issues/89
     - RailsCasts 典型课程(代码较简短，有网页端演示效果)
       - [#302 In-Place Editing](http://railscasts.com/episodes/302-in-place-editing)
+        - 利用 “Best In Place” gem，可以实现不必刷新或离开当前网页，直接在编辑框中修改属性值，本教程介绍了如何添加多种字段类型的原地编辑与校验。
       - [#244 Gravatar](http://railscasts.com/episodes/244-gravatar)
-      - [#134 Paperclip](http://railscasts.com/episodes/134-paperclip)
+        - Gravatar 是一个为用户提供头像的服务，本教程介绍了如何在 Rails 中轻易地调用它，实现用户头像显示。
+      - [#17 HABTM Checkboxes](http://railscasts.com/episodes/17-habtm-checkboxes)
+        - 如何创建一组复选框并用它们管理 HABTM(has and belongs to many)关系？本教程将准确讲解这个问题。
 
   - [[ruby 优化]]
 
