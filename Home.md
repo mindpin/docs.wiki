@@ -81,6 +81,8 @@
 
   - RailsCasts 典型课程(代码较简短，有网页段演示效果)
     - [#302 In-Place Editing](http://railscasts.com/episodes/302-in-place-editing)
+    - [#244 Gravatar](http://railscasts.com/episodes/244-gravatar)
+    - [#134 Paperclip](http://railscasts.com/episodes/134-paperclip)
 
   - [[ruby 优化]]
 
