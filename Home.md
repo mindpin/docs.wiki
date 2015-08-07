@@ -84,7 +84,9 @@
       - [#244 Gravatar](http://railscasts.com/episodes/244-gravatar)
         - Gravatar 是一个为用户提供头像的服务，本教程介绍了如何在 Rails 中轻易地调用它，实现用户头像显示。
       - [#17 HABTM Checkboxes](http://railscasts.com/episodes/17-habtm-checkboxes)
-        - 如何创建一组复选框并用它们管理 HABTM(has and belongs to many)关系？本教程将准确讲解这个问题。
+        - 如何创建一组复选框并用它们管理 HABTM(has and belongs to many) 关系？本教程专门讲解这个问题。
+      - [#57 Create Model Through Text Field](http://railscasts.com/episodes/57-create-model-through-text-field)
+        - 如何借助文本输入，在查看下拉列表项的同时顺便创建新的选项？本教程介绍了一种很好的方法。
 
   - [[ruby 优化]]
 
