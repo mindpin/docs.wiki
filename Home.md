@@ -80,7 +80,7 @@
       - 调研结果如下 - https://github.com/mindpin/problems/issues/89
 
   - RailsCasts 典型课程(代码较简短，有网页段演示效果)
-    - 链接 - todo
+    - [#302 In-Place Editing](http://railscasts.com/episodes/302-in-place-editing)
 
   - [[ruby 优化]]
 
