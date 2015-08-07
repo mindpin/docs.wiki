@@ -79,6 +79,9 @@
     - 某个录制字符界面操作过程的服务：https://asciinema.org/  
       - 调研结果如下 - https://github.com/mindpin/problems/issues/89
 
+  - RailsCasts 典型课程(代码较简短，有网页段演示效果)
+    - 链接 - todo
+
   - [[ruby 优化]]
 
   - 在没有数据库的情况下，实现模型关联 https://github.com/solnic/virtus
