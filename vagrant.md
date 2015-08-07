@@ -3,6 +3,9 @@
 新鲜物: 在线虚拟机镜像仓库 - vagrantcloud  
 https://github.com/mindpin/tech-exp/issues/7
 
+RailsCasts ep292 - Virtual Machines with Vagrant  
+http://railscasts.com/episodes/292-virtual-machines-with-vagrant
+
 ## 以上资料由 @pimgeek 汇总
 
 
