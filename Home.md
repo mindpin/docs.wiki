@@ -76,7 +76,8 @@
   - [[滑板书和现在版本的差异]]
 
   - 希望进一步了解：
-    - 某个录制字符界面操作过程的服务：https://asciinema.org/
+    - 某个录制字符界面操作过程的服务：https://asciinema.org/  
+      - 调研结果如下 - https://github.com/mindpin/problems/issues/89
 
   - [[ruby 优化]]
 
