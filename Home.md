@@ -79,3 +79,5 @@
     - 某个录制字符界面操作过程的服务：https://asciinema.org/
 
   - [[ruby 优化]]
+
+  - 在没有数据库的情况下，实现模型关联 https://github.com/solnic/virtus
