@@ -82,3 +82,5 @@
   - 在没有数据库的情况下，实现模型关联 https://github.com/solnic/virtus
 
   - 集群自动化管理工具 Chef 介绍 http://blackanger.gitbooks.io/tao-of-chef/content/
+
+  - [[移动混合开发]]
