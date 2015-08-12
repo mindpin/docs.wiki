@@ -11,3 +11,7 @@ https://ruby-china.org/topics/7119
 > 吴笛 / 夏实来写 behaviour text ..  
 > 宋亮 / 李飞配合编写 step definition ..  
 > 开发 demo ..
+
+
+入门介绍  
+https://danielzhangqinglong.github.io/2015/03/02/rails-test-samples/
