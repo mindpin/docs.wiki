@@ -31,6 +31,8 @@
     - [[sidekiq]]
   - 测试方法
     - [[rspec]]
+    - [[cucumber]]
+    - [[capybara]]
   - 角色权限控制
     - [[cancan]] - 好像不更新了
     - [[pundit]]
