@@ -11,5 +11,5 @@ https://ruby-china.org/topics/7119
 > ----------
 > 设想的使用过程：  
 > 吴笛 / 夏实来写 behaviour text ..  
-> 宋亮 / 李飞配合编写 step definition ..
+> 宋亮 / 李飞配合编写 step definition ..  
 > 开发 demo ..
