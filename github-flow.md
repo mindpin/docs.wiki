@@ -152,5 +152,5 @@ github 团队自己用的应该是单版本库策略，也就是所有人都不�
 
 ### 其他参考
 
-how github uses github to build github
+how github uses github to build github  
 http://zachholman.com/talk/how-github-uses-github-to-build-github/
