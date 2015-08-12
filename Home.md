@@ -31,6 +31,9 @@
     - [[sidekiq]]
   - 测试方法
     - [[rspec]]
+  - 角色权限控制
+    - [[cancan]] - 好像不更新了
+    - [[pundit]]
   - 集成方法
     - [[rails composer]]
     - [[可集成组件的集成规范]]
