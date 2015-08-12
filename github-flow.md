@@ -147,3 +147,10 @@ github 团队自己用的应该是单版本库策略，也就是所有人都不�
 
 - Q：如果一个线上 BUG 同时影响到用户使用和后续开发，应该如何确定在新旧版本中的修改顺序。  
   A：先尽快做到不影响用户使用（也就是说尽快修改线上版本），然后，再来解决影响后续开发的问题。
+
+------------
+
+### 其他参考
+
+how github uses github to build github
+http://zachholman.com/talk/how-github-uses-github-to-build-github/
