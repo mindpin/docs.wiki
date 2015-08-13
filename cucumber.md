@@ -49,3 +49,5 @@ https://danielzhangqinglong.github.io/2015/03/02/rails-test-samples/
 - 在很多场景下可以用 * 替代部分关键词
 - 每个场景都应该是独立的，不要依赖其他场景来运行
 - 要避免把 Then 那么 部分的描述放到场景名称里
+- 例子不要太多，要精心选取核心实例  
+  github.com/josephwilk/pairwise/wiki
