@@ -26,6 +26,8 @@ https://danielzhangqinglong.github.io/2015/03/02/rails-test-samples/
 
 中文关键词对应表  
 
+| keywords | 关键词 |
+|------------------|--------------------------|
 | feature          | "功能"                   |
 | background       | "背景"                   |
 | scenario         | "场景", "剧本"             |
