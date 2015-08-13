@@ -15,3 +15,8 @@ https://ruby-china.org/topics/7119
 
 入门介绍  
 https://danielzhangqinglong.github.io/2015/03/02/rails-test-samples/
+
+----------------------
+
+一张不错的图  
+![](http://i.teamkn.com/i/CqQ8ShCq.png)
