@@ -54,4 +54,7 @@ https://danielzhangqinglong.github.io/2015/03/02/rails-test-samples/
 - 场景描述要避免过分细节化，具体参考黄瓜书第六章  
   通过嵌套步骤实现 feature 复用的方法见 81 页. 但是应该尽量避免这宗嵌套步骤的写法。
 - 避免使用 imperative programming （命令式），而是使用 declarative programming （声明式）  
-  前者就像 ruby，后者就像 css. 要指明 what 而不是指明 how.
+  前者就像 ruby，后者就像 css. 要指明 what 而不是指明 how.  
+  参考黄瓜书 94 页
+- relishapp.com  
+  这个网站非常棒！可以以更加容易阅读的形式展示和管理所有 feature
