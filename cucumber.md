@@ -16,6 +16,9 @@ https://ruby-china.org/topics/7119
 入门介绍  
 https://danielzhangqinglong.github.io/2015/03/02/rails-test-samples/
 
+开发时可以安装 sublime text 2 插件  
+使用 ctrl + shift + p 选 install 输入 cucumber 就可以找到
+
 ----------------------
 
 一张不错的图  
