@@ -50,4 +50,5 @@ https://danielzhangqinglong.github.io/2015/03/02/rails-test-samples/
 - 每个场景都应该是独立的，不要依赖其他场景来运行
 - 要避免把 Then 那么 部分的描述放到场景名称里
 - 例子不要太多，要精心选取核心实例  
-  github.com/josephwilk/pairwise/wiki
+  https://github.com/josephwilk/pairwise/wiki
+- 场景描述要避免过分细节化，具体参考黄瓜书第六章
