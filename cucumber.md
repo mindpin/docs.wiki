@@ -43,3 +43,5 @@ https://danielzhangqinglong.github.io/2015/03/02/rails-test-samples/
 | then (code)      | "那么"                   |
 | and (code)       | "而且", "并且", "同时"       |
 | but (code)       | "但是"                   |
+
+在很多场景下可以用 * 替代部分关键词
