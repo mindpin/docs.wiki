@@ -58,3 +58,4 @@ https://danielzhangqinglong.github.io/2015/03/02/rails-test-samples/
   参考黄瓜书 94 页
 - relishapp.com  
   这个网站非常棒！可以以更加容易阅读的形式展示和管理所有 feature
+- 可以用 `cucumber --dry-run` 来仅解析测试结构，而不实际运行测试
