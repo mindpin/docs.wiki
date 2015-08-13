@@ -44,11 +44,14 @@ https://danielzhangqinglong.github.io/2015/03/02/rails-test-samples/
 | and (code)       | "而且", "并且", "同时"       |
 | but (code)       | "但是"                   |
 
-### 一些 tips
+### 宋亮的一些 tips 和笔记
 
 - 在很多场景下可以用 * 替代部分关键词
 - 每个场景都应该是独立的，不要依赖其他场景来运行
 - 要避免把 Then 那么 部分的描述放到场景名称里
 - 例子不要太多，要精心选取核心实例  
   https://github.com/josephwilk/pairwise/wiki
-- 场景描述要避免过分细节化，具体参考黄瓜书第六章
+- 场景描述要避免过分细节化，具体参考黄瓜书第六章  
+  通过嵌套步骤实现 feature 复用的方法见 81 页. 但是应该尽量避免这宗嵌套步骤的写法。
+- 避免使用 imperative programming （命令式），而是使用 declarative programming （声明式）  
+  前者就像 ruby，后者就像 css. 要指明 what 而不是指明 how.
