@@ -106,4 +106,4 @@
 
   - ruby 命令行工具实现相关的一些库 http://www.sitepoint.com/ruby-command-line-interface-gems/
 
-  - [[2015-08-12-教育产品情报收集]]
+  - [[20150812-教育产品情报收集]]
