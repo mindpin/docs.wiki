@@ -64,3 +64,5 @@ https://danielzhangqinglong.github.io/2015/03/02/rails-test-samples/
   http://i.teamkn.com/i/mHr7KMMQ.png
 - 标签机制配合 before after around 会特别方便，参考 144 页
 - 有时候需要一些技巧来处理异步系统调用的问题，参考 154 页
+- 测试分为规格测试和特性描述测试，规格测试也就是一般意义上说的那些测试。  
+  而特性描述测试适合于用来探索其他人开发的业务系统或老旧代码。是用来覆盖系统行为，而不是提前驱动开发的。
