@@ -63,3 +63,4 @@ https://danielzhangqinglong.github.io/2015/03/02/rails-test-samples/
 - 从解耦角度考虑 cucumber 应该是直接针对领域模型，而和用户界面保持彼此无关的。  
   http://i.teamkn.com/i/mHr7KMMQ.png
 - 标签机制配合 before after around 会特别方便，参考 144 页
+- 有时候需要一些技巧来处理异步系统调用的问题，参考 154 页
