@@ -2,3 +2,6 @@
 
 httpparty  
 http://johnnunemaker.com/httparty/
+
+rest-client
+https://github.com/rest-client/rest-client
