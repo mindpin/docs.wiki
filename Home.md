@@ -113,3 +113,5 @@
   - [[ruby http 请求处理相关库]]
 
   - android icon  https://github.com/JoanZapata/android-iconify
+  
+  - 自助 Android 镜像服务搭建 http://chinagdg.org/2015/08/android_sdk/
