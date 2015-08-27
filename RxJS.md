@@ -25,7 +25,7 @@ http://rxmarbles.com/
 
 ![](http://i.teamkn.com/i/lLZNIiQu.png)
 
-一种专门针对 RxJS 的可视化审查工具：RxVision，利用它可以快速  
+一种专门针对 RxJS 的可视化审查工具：RxVision，利用它可以可视化地查看 RxJS 程序形成了哪些 Stream，以及它们之间的关联  
 http://jaredforsyth.com/2015/03/06/visualizing-reactive-streams-hot-and-cold/
 
 ![](http://i.teamkn.com/i/zFlrZo7O.png)
