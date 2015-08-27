@@ -20,6 +20,11 @@ https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 
 ![](http://i.teamkn.com/i/Ry7nweo8.png)
 
+在 RxMarbles 这个网站上，你可以看到 RxJS 的许多操作符对应的“流示意图”，图上的事件点是可拖拽的。  
+http://rxmarbles.com/
+
+![](http://i.teamkn.com/i/lLZNIiQu.png)
+
 一种专门针对 RxJS 的可视化审查工具：RxVision，利用它可以快速  
 http://jaredforsyth.com/2015/03/06/visualizing-reactive-streams-hot-and-cold/
 
