@@ -23,5 +23,9 @@ https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 一种专门针对 RxJS 的可视化审查工具：RxVision，利用它可以快速  
 http://jaredforsyth.com/2015/03/06/visualizing-reactive-streams-hot-and-cold/
 
+![](http://i.teamkn.com/i/zFlrZo7O.png)
+
 你还可以把自己写的 Clojurescript 代码放进下面的交互网页中，亲自查看 RxVision 的使用效果。  
 http://jaredforsyth.com/rxvision/examples/playground/
+
+![](http://i.teamkn.com/i/UKt896Ci.png)
