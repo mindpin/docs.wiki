@@ -14,6 +14,14 @@ https://github.com/xgrommx/rx-book
 一篇中文文章（就是选自上面的 rx-book 的）  
 https://github.com/benjycui/introrx-chinese-edition  
 对应这篇文章  
-http://xgrommx.github.io/rx-book/content/guidelines/introduction/index.html
+http://xgrommx.github.io/rx-book/content/guidelines/introduction/index.html  
+或者翻墙访问原始 Gist  
+https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 
 ![](http://i.teamkn.com/i/Ry7nweo8.png)
+
+一种专门针对 RxJS 的可视化审查工具：RxVision，利用它可以快速  
+http://jaredforsyth.com/2015/03/06/visualizing-reactive-streams-hot-and-cold/
+
+你还可以把自己写的 Clojurescript 代码放进下面的交互网页中，亲自查看 RxVision 的使用效果。  
+http://jaredforsyth.com/rxvision/examples/playground/
