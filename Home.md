@@ -117,3 +117,5 @@
   - 自助 Android 镜像服务搭建 http://chinagdg.org/2015/08/android_sdk/
 
   - [[Rails I18n]]
+
+  - [[通过浏览器启动桌面应用程序]]
