@@ -11,6 +11,9 @@ http://xgrommx.github.io/rx-book
 对应项目地址  
 https://github.com/xgrommx/rx-book
 
+讲解 Functionl Programming 典型操作（map,filter,concatAll,reduce,zip）的交互式教程，亲测有用。  
+http://reactivex.io/learnrx/ 
+
 一篇中文文章（就是选自上面的 rx-book 的）  
 https://github.com/benjycui/introrx-chinese-edition  
 对应这篇文章  
