@@ -54,6 +54,7 @@
   - [[markdown]]  
   - [[github wiki]]
     - [[使用 git 简化 github wiki 的编写]]
+    - [[使用 github wiki 内置的 rss 订阅功能]]
 
 -------------
 
