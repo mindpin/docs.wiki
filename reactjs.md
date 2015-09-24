@@ -9,3 +9,6 @@ http://aspiringwebdev.com/react-js-and-flux-in-rails-a-complete-example/
 
 http://blog.arkency.com/rails-react/  
 一本电子书，挺贵的，还没写完，也不提供试读 (╯‵□′)╯︵┻━┻
+
+http://react-component.github.io/badgeboard/  
+一些已经做好的前端小组件
