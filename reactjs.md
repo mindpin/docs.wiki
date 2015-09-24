@@ -3,3 +3,9 @@ https://www.airpair.com/reactjs/posts/reactjs-a-guide-for-rails-developers
 
 http://ju.outofmemory.cn/entry/170741  
 react-rails 简介（包括服务端渲染方法）
+
+http://aspiringwebdev.com/react-js-and-flux-in-rails-a-complete-example/  
+一个 rails 中使用 reactjs 和 flux 的范例
+
+http://blog.arkency.com/rails-react/  
+一本电子书，挺贵的，还没写完，也不提供试读 (╯‵□′)╯︵┻━┻
