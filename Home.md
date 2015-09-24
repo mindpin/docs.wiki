@@ -64,7 +64,7 @@
 
 - TIPS & FAQ
   - [[jquery 小技巧]]
-  - [[一些 css 基础概念例子]]
+  - 一些 css 基础概念例子 http://markdown.4ye.me/O7qtk7I6/latest
 
 --------------
 
