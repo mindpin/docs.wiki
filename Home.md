@@ -137,3 +137,6 @@
   - 视频播放组件：  
     [[jwplayer]] http://www.jwplayer.com/products/jwplayer/
     [[ckplayer]] http://www.ckplayer.com/
+
+  - 这个网站好像比 jsfiddle 好用啊  
+    http://jsbin.com/?html,css,js,output
