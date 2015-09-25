@@ -15,3 +15,6 @@ http://react-component.github.io/badgeboard/
 
 http://zhuanlan.zhihu.com/FrontendMagazine/19900243  
 flux 傻瓜教程
+
+http://jamestw.logdown.com/posts/257890-257890-reactjs-prop  
+React.PropTypes 的介绍
