@@ -133,3 +133,7 @@
   - 网页爬虫/抓取：[[kimono]]
 
   - 中文排版最佳实践：http://zhuanlan.zhihu.com/FrontendMagazine/19891152
+
+  - 视频播放组件：  
+    [[jwplayer]] http://www.jwplayer.com/products/jwplayer/
+    [[ckplayer]] http://www.ckplayer.com/
