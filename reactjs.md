@@ -12,3 +12,6 @@ http://blog.arkency.com/rails-react/
 
 http://react-component.github.io/badgeboard/  
 一些已经做好的前端小组件
+
+http://zhuanlan.zhihu.com/FrontendMagazine/19900243  
+flux 傻瓜教程
