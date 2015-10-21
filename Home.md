@@ -140,3 +140,5 @@
 
   - 这个网站好像比 jsfiddle 好用啊  
     http://jsbin.com/?html,css,js,output
+
+  - [[从头安装 debian7 + 开发/运行环境步骤]]
