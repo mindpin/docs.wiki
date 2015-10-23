@@ -119,6 +119,9 @@ gem sources --add https://ruby.taobao.org/ --remove https://rubygems.org/
 gem install bundler
 ```
 
+# 安装 elasticsearch
+https://github.com/mindpin/tech-exp/issues/89
+
 
 # 其他注意事项
 系统自带 wget 1.11.4 版本有个BUG，影响到某些情况下的 https 的使用 http://wiki.openwrt.org/doc/howto/wget-ssl-certs  
