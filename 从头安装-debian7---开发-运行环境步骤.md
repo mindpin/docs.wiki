@@ -38,3 +38,6 @@ curl -sSL https://get.rvm.io | bash -s stable
 gem install bundler
 
 ```
+
+# 安装 elasticsearch
+https://github.com/mindpin/tech-exp/issues/89
