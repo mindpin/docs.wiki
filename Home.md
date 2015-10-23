@@ -142,3 +142,5 @@
     http://jsbin.com/?html,css,js,output
 
   - [[从头安装 debian7 + 开发/运行环境步骤]]
+
+  - [[Rails Engine simple_form配置规范]]
