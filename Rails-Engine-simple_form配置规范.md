@@ -1,4 +1,3 @@
-### engine simple_form配置规范
 使用simple_form 主要也是为了方便，大多数情况下，我们使用的wrappers都是默认的 bootstrap: **vertical_form**
 
 正常的 **config/initializers/simple_form_bootstrap.rb**
