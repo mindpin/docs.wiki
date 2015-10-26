@@ -146,3 +146,5 @@
   - [[在 redhat5 上 从头安装开发/运行环境步骤]]
 
   - [[Rails Engine simple_form配置规范]]
+
+  - [[编码练习题]]
