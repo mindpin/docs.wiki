@@ -135,8 +135,8 @@
   - 中文排版最佳实践：http://zhuanlan.zhihu.com/FrontendMagazine/19891152
 
   - 视频播放组件：  
-    [[jwplayer]] http://www.jwplayer.com/products/jwplayer/
-    [[ckplayer]] http://www.ckplayer.com/
+    [[jwplayer]] http://www.jwplayer.com/products/jwplayer/  
+    [[ckplayer]] http://www.ckplayer.com/  
 
   - 这个网站好像比 jsfiddle 好用啊  
     http://jsbin.com/?html,css,js,output
