@@ -18,3 +18,6 @@ flux 傻瓜教程
 
 http://jamestw.logdown.com/posts/257890-257890-reactjs-prop  
 React.PropTypes 的介绍
+
+http://repo.tiye.me/100offer-sharing/presentation.html#slide1
+简聊团队的 reactjs 经验分享
