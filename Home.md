@@ -37,6 +37,7 @@
     - [[cancan]] - 好像不更新了
     - [[pundit]]
   - 集成方法
+    - [[jenkins 的使用]]
     - [[rails composer]]
     - [[可集成组件的集成规范]]
     - [[travis CI 配置]]
