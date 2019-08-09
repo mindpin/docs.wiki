@@ -28,6 +28,6 @@ github wiki 不一定需要在线编写。
 
 - **第三步，提交回 github**
 
-  编辑完所需要编辑的文件之后，再在本地使用 git 进行 `commit` 然后 `push` 回去就可以了。
+  编辑完所需要编辑的文件之后，再在本地使用 git 进行 `commit` 然后 `push` 回去就可以了dd。
 
   ![](http://i.teamkn.com/i/Vpws8T9z.png)
